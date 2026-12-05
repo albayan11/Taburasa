@@ -296,7 +296,9 @@ button, input, textarea { font: inherit; color: inherit; }
   grid-template-rows: 1fr auto;
   min-height: 100svh;
   padding-top: calc(var(--header-h) + var(--s-5));
-  overflow: clip;
+  /* potong hanya ke samping, supaya pita miring di bawah tidak terpotong */
+  overflow-x: clip;
+  overflow-y: visible;
 }
 
 .hero__in {
@@ -781,7 +783,7 @@ button, input, textarea { font: inherit; color: inherit; }
 }
 
 /* -------------------------------------------------------------- 7. Bento */
-.alasan { padding-block: var(--section); }
+.alasan { padding-block: var(--section); border-top: var(--garis) solid var(--arang); }
 
 .bento {
   list-style: none;
