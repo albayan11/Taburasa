@@ -923,6 +923,14 @@ button, input, textarea { font: inherit; color: inherit; }
 }
 
 .katalog { list-style: none; margin-top: var(--s-3); }
+.katalog__sub { margin-top: var(--s-7); padding-top: var(--s-5); border-top: var(--garis) solid var(--arang); }
+.katalog__sub-t { font-family: var(--f-display); font-weight: 900; font-size: var(--t-xl); line-height: 1.1; }
+.katalog__sub-p { margin-top: 0.3rem; color: var(--arang-lunak); }
+.item.item--paket { grid-template-columns: clamp(5.5rem, 24vw, 9.5rem) minmax(0, 1fr); }
+@media (max-width: 599px) {
+  .item.item--paket { grid-template-columns: minmax(0, 1fr); gap: var(--s-3); }
+  .item--paket .item__art { justify-content: flex-start; width: 9.5rem; }
+}
 
 /* Baris daftar harga ala papan menu warung: nama ....... harga */
 .item {

@@ -77,6 +77,43 @@ window.TABURASA = {
       deskripsi: "Paling hemat per gram. Cocok jadi oleh-oleh khas Medan buat dibawa pulang.",
       kemasan: "Toples food grade + stiker",
     },
+
+    /* PAKET BUNDLING. `isi` = isi paket; harga normal & hematnya dihitung otomatis.
+       Ganti `harga` kalau mau mengubah potongan paket. */
+    {
+      id: "paket-mahasiswa",
+      nama: "Paket Mahasiswa",
+      alias: "1 Saku + 1 Kecil",
+      ikon: "i-paket-mhs",
+      isi: [{ id: "saku", jumlah: 1 }, { id: "kecil", jumlah: 1 }],
+      berat: 140,
+      harga: 45000,
+      deskripsi: "Saku buat dibawa ke kampus, toples Kecil buat stok di kos. Aman sampai akhir bulan.",
+      kemasan: "1 sachet + 1 toples food grade",
+    },
+    {
+      id: "paket-kantor",
+      nama: "Paket Pekerja Kantoran",
+      alias: "1 Saku + 2 Sedang",
+      ikon: "i-paket-kantor",
+      isi: [{ id: "saku", jumlah: 1 }, { id: "sedang", jumlah: 2 }],
+      berat: 440,
+      harga: 135000,
+      deskripsi: "Saku di tas kerja, satu toples Sedang di laci kantor, satu lagi buat di rumah.",
+      kemasan: "1 sachet + 2 toples food grade",
+    },
+    {
+      id: "paket-mudik",
+      nama: "Paket Mudik Keluarga",
+      alias: "2 Saku + 3 Besar",
+      ikon: "i-paket-mudik",
+      badge: "Oleh-oleh",
+      isi: [{ id: "saku", jumlah: 2 }, { id: "besar", jumlah: 3 }],
+      berat: 980,
+      harga: 285000,
+      deskripsi: "Dua Saku buat camilan di perjalanan, tiga toples Besar buat keluarga di kampung halaman.",
+      kemasan: "2 sachet + 3 toples food grade",
+    },
   ],
 
   /* `biaya` dalam rupiah. 0 = ditampilkan sebagai "Gratis". null = "Dihitung admin" (mis. ekspedisi). */

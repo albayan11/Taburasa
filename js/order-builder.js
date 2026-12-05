@@ -128,6 +128,9 @@
     "i-toples-sedang": "0 0 212 250",
     "i-toples-besar": "0 0 212 250",
     "i-paket": "0 0 320 300",
+    "i-paket-mhs": "0 0 320 262",
+    "i-paket-kantor": "0 0 320 262",
+    "i-paket-mudik": "0 0 320 262",
   };
 
   function renderKatalog() {
@@ -135,7 +138,11 @@
       .map((p, i) => {
         const normal = hargaNormal(p);
         const hemat = normal - p.harga;
-        return `
+        const pemisah =
+          p.isi && DATA.produk.findIndex((x) => x.isi) === i
+            ? `<li class="katalog__sub" data-reveal><p class="katalog__sub-t">Paket bundling</p><p class="katalog__sub-p">Isi campur sesuai kebutuhan, lebih hemat daripada beli satuan.</p></li>`
+            : "";
+        return `${pemisah}
         <li class="item${p.isi ? " item--paket" : ""}" data-id="${esc(p.id)}" data-reveal style="--i:${i}">
           ${p.badge ? `<span class="item__badge">★ ${esc(p.badge)}</span>` : ""}
           <div class="item__art" aria-hidden="true"><svg viewBox="${VIEWBOX[p.ikon] || "0 0 200 280"}"><use href="#${esc(p.ikon)}"/></svg></div>
