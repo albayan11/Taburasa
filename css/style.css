@@ -234,6 +234,11 @@ button, input, textarea { font: inherit; color: inherit; }
 
 @media (min-width: 900px) {
   .nav { display: flex; gap: clamp(1rem, 2.4vw, 2.2rem); }
+  .nav a { white-space: nowrap; }
+}
+@media (min-width: 900px) and (max-width: 1099px) {
+  .nav { gap: 0.85rem; }
+  .nav a { font-size: 0.9rem; }
 }
 
 /* ----------------------------------------------------------- 4. Preloader */
@@ -896,9 +901,8 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* ------------------------------------------------- 7b. Produk asli */
 .asli {
-  padding-block: var(--section);
-  background: var(--kraft);
-  border-top: var(--garis) solid var(--arang);
+  /* latar sama dengan "Kenapa Taburasa", jadi jarak atas cukup setengah */
+  padding-block: calc(var(--section) * 0.5) var(--section);
 }
 .asli__grid { display: grid; gap: var(--s-7); margin-top: var(--s-6); }
 @media (min-width: 900px) {
