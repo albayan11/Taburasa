@@ -88,7 +88,7 @@ window.TABURASA = {
       isi: [{ id: "saku", jumlah: 1 }, { id: "kecil", jumlah: 1 }],
       berat: 140,
       harga: 45000,
-      deskripsi: "Saku buat dibawa ke kampus, toples Kecil buat stok di kos. Aman sampai akhir bulan.",
+      deskripsi: "Saku buat dibawa ke kampus, toples kecil buat stok di kos. Aman sampai akhir bulan.",
       kemasan: "1 sachet + 1 toples food grade",
     },
     {
@@ -99,7 +99,7 @@ window.TABURASA = {
       isi: [{ id: "saku", jumlah: 1 }, { id: "sedang", jumlah: 2 }],
       berat: 440,
       harga: 135000,
-      deskripsi: "Saku di tas kerja, satu toples Sedang di laci kantor, satu lagi buat di rumah.",
+      deskripsi: "Saku di tas kerja, satu toples sedang di laci kantor, satu lagi buat di rumah.",
       kemasan: "1 sachet + 2 toples food grade",
     },
     {
@@ -111,7 +111,7 @@ window.TABURASA = {
       isi: [{ id: "saku", jumlah: 2 }, { id: "besar", jumlah: 3 }],
       berat: 980,
       harga: 285000,
-      deskripsi: "Dua Saku buat camilan di perjalanan, tiga toples Besar buat keluarga di kampung halaman.",
+      deskripsi: "Dua saku buat camilan di perjalanan, tiga toples besar buat keluarga di kampung halaman.",
       kemasan: "2 sachet + 3 toples food grade",
     },
   ],
@@ -151,7 +151,7 @@ window.TABURASA = {
     },
     {
       sorot: "Oleh-oleh",
-      teks: "Beli dua toples Besar buat oleh-oleh pulang ke Jakarta. Sampai rumah masih renyah, keluarga langsung minta lagi.",
+      teks: "Beli dua toples besar buat oleh-oleh pulang ke Jakarta. Sampai rumah masih renyah, keluarga langsung minta lagi.",
       siapa: "Perantau",
       detail: "pulang kampung",
       jam: "20.15",
@@ -165,7 +165,7 @@ window.TABURASA = {
     },
     {
       sorot: "Hemat",
-      teks: "Anak kos wajib punya. Satu toples Kecil cukup buat seminggu lauk darurat.",
+      teks: "Anak kos wajib punya. Satu toples kecil cukup buat seminggu lauk darurat.",
       siapa: "Mahasiswa",
       detail: "angkatan 2023",
       jam: "21.40",
