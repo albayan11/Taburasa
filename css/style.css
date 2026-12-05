@@ -40,7 +40,9 @@ body {
 body::after {
   content: "";
   position: fixed;
-  inset: 0;
+  /* mulai di bawah header: Safari iPhone mewarnai area notch dari elemen
+     fixed paling atas, jadi lapisan grain tidak boleh menempel di atas */
+  inset: var(--header-h) 0 0 0;
   z-index: 900;
   pointer-events: none;
   background-image: var(--grain);
@@ -166,12 +168,23 @@ button, input, textarea { font: inherit; color: inherit; }
   inset: 0 0 auto 0;
   z-index: 100;
   height: var(--header-h);
+  background: var(--nasi); /* selalu padat, supaya notch iPhone ikut krem */
   border-bottom: var(--garis) solid transparent;
   transition: background-color var(--d-sedang), border-color var(--d-sedang);
 }
 .site-header.is-scrolled {
   background: var(--nasi);
   border-bottom-color: var(--arang);
+}
+.site-header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image: var(--grain);
+  background-size: 220px 220px;
+  opacity: 0.3;
 }
 /* iPhone (notch / Dynamic Island): tutup celah di atas header supaya konten
    yang di-scroll tidak kelihatan di antara status bar dan header */
