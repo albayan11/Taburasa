@@ -128,9 +128,9 @@
     "i-toples-sedang": "0 0 212 250",
     "i-toples-besar": "0 0 212 250",
     "i-paket": "0 0 320 300",
-    "i-paket-mhs": "0 0 320 262",
-    "i-paket-kantor": "0 0 320 262",
-    "i-paket-mudik": "0 0 320 262",
+    "i-paket-mhs": "0 0 320 160",
+    "i-paket-kantor": "0 0 320 160",
+    "i-paket-mudik": "0 0 320 160",
   };
 
   function renderKatalog() {
