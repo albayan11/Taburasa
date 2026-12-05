@@ -896,7 +896,6 @@ button, input, textarea { font: inherit; color: inherit; }
 .pesan {
   padding-block: max(1rem, calc(var(--section) * 0.45 - 1cm)) var(--section);
   background: var(--nasi);
-  border-top: var(--garis) solid var(--arang);
 }
 .pesan__grid { display: grid; gap: var(--s-7); }
 
