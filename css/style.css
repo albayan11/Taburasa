@@ -173,6 +173,18 @@ button, input, textarea { font: inherit; color: inherit; }
   background: var(--nasi);
   border-bottom-color: var(--arang);
 }
+/* iPhone (notch / Dynamic Island): tutup celah di atas header supaya konten
+   yang di-scroll tidak kelihatan di antara status bar dan header */
+.site-header::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: calc(env(safe-area-inset-top, 0px) + 120px);
+  background: var(--nasi);
+  pointer-events: none;
+}
 .site-header__in {
   display: flex;
   align-items: center;
@@ -902,7 +914,7 @@ button, input, textarea { font: inherit; color: inherit; }
 /* ------------------------------------------------- 7b. Produk asli */
 .asli {
   /* latar sama dengan "Kenapa Taburasa", jadi jarak atas cukup setengah */
-  padding-block: calc(var(--section) * 0.5) var(--section);
+  padding-block: max(1rem, calc(var(--section) * 0.45 - 1cm)) var(--section);
 }
 .asli__grid { display: grid; gap: var(--s-7); margin-top: var(--s-6); }
 @media (min-width: 900px) {

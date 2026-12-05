@@ -314,3 +314,8 @@
   .mode__malam * { animation: none !important; }
   .mode__taburan { display: none; }
 }
+
+/* HP: jam jangan keluar layar (art selebar kolom, jadi left negatif kepotong) */
+@media (max-width: 520px) {
+  .mode__jam { left: -1%; top: 2%; width: 23%; }
+}
