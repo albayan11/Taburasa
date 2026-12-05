@@ -81,7 +81,7 @@ window.TABURASA = {
 
   /* `biaya` dalam rupiah. 0 = ditampilkan sebagai "Gratis". null = "Dihitung admin" (mis. ekspedisi). */
   pengiriman: [
-    { id: "antar-bandung", nama: "Antar / COD Area Bandung", ket: "Diantar ke rumah, kantor, atau kos di Bandung", biaya: 0 },
+    { id: "antar-bandung", nama: "Antar / COD Area Bandung", ket: "Diantar ke rumah, kantor, atau kos di Bandung, ongkir dihitung admin", biaya: null },
     { id: "luar-kota", nama: "Kirim Luar Kota", ket: "Lewat ekspedisi, ongkir dihitung admin", biaya: null },
     { id: "ambil", nama: "Ambil di Tempat", ket: "Lokasi dan jam diatur lewat chat", biaya: 0 },
   ],
