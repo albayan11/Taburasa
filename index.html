@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="id" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Taburasa — Teri Tabur Medan, lauk, camilan & oleh-oleh khas Medan</title>
+  <meta name="description" content="Taburasa: Teri Tabur Medan renyah dan gurih, tahan disimpan tanpa kulkas. Lauk praktis di rumah, bekal kerja, stok anak kos, sampai oleh-oleh khas Medan. Empat ukuran mulai Rp15.000. Pesan via WhatsApp, COD area Bandung atau kirim ke luar kota.">
+  <meta name="keywords" content="teri tabur medan, teri medan, oleh-oleh medan, oleh oleh khas medan, lauk praktis, bekal kerja, camilan, taburasa, teri crispy">
+  <meta name="theme-color" content="#FAF5EB">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Taburasa">
+  <meta property="og:title" content="Taburasa — Nasi hangat doang? Taburin aja.">
+  <meta property="og:description" content="Teri Tabur Medan buat semua: lauk praktis, camilan, dan oleh-oleh khas Medan. Tanpa kompor, tanpa kulkas. Mulai Rp15.000.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1613'/%3E%3Cpath fill='%23F59E0B' d='M8 33c9-10 27-11 38-4l10-6-3 9 3 9-10-5c-11 6-29 6-38-3Z'/%3E%3Ccircle cx='17' cy='31' r='2.4' fill='%231C1613'/%3E%3C/svg%3E">
+
+  <!-- Tandai JS aktif secepat mungkin supaya state awal animasi tidak berkedip -->
+  <script>document.documentElement.className = "js";</script>
+
+  <!-- Font: tiap keluarga di <link> terpisah supaya satu gagal tidak menjatuhkan yang lain -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Langsung ke isi halaman</a>
+
+  <!-- =====================================================================
+       SPRITE SVG — ilustrasi cukil (linocut) buatan sendiri.
+       Tiap gambar = lapis warna yang digeser sedikit + garis kunci hitam,
+       meniru cetak sablon yang registrasinya tidak sempurna.
+       --c1 / --c2 / --c3 bisa ditimpa dari CSS untuk ganti warna.
+       ===================================================================== -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <!-- Butir teri Medan -->
+      <symbol id="i-teri" viewBox="0 0 122 44">
+        <path fill="var(--c1, #F59E0B)" d="M4 21C22 5 70 3 95 15l19-10-6 15 6 15-19-9C70 36 24 37 4 21Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" d="M4 21C22 5 70 3 95 15l19-10-6 15 6 15-19-9C70 36 24 37 4 21Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M32 21c18-6 40-5 58 0M45 13l3 7M57 11l2 8M69 12l1 8M81 14v7"/>
+        <circle cx="18" cy="19" r="3.4" fill="currentColor"/>
+      </symbol>
+
+      <!-- Teri versi rapi (isi pas di dalam garis), untuk ukuran besar di wordmark footer -->
+      <symbol id="i-teri-rapi" viewBox="0 0 122 44">
+        <path fill="none" stroke="var(--c2, #FAF5EB)" stroke-width="7" stroke-linejoin="round" d="M4 21C22 5 70 3 95 15l19-10-6 15 6 15-19-9C70 36 24 37 4 21Z"/>
+        <path fill="var(--c1, #F59E0B)" d="M4 21C22 5 70 3 95 15l19-10-6 15 6 15-19-9C70 36 24 37 4 21Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" d="M4 21C22 5 70 3 95 15l19-10-6 15 6 15-19-9C70 36 24 37 4 21Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M32 21c18-6 40-5 58 0M45 13l3 7M57 11l2 8M69 12l1 8M81 14v7"/>
+        <circle cx="18" cy="19" r="3.4" fill="currentColor"/>
+      </symbol>
+      <!-- Irisan cabai -->
+      <symbol id="i-cabai" viewBox="0 0 48 48">
+        <circle cx="23" cy="23" r="18" fill="var(--c1, #DC2626)"/>
+        <circle cx="23" cy="23" r="18" fill="none" stroke="currentColor" stroke-width="3.2"/>
+        <circle cx="23" cy="23" r="8.5" fill="var(--c2, #FAF5EB)" stroke="currentColor" stroke-width="2.6"/>
+        <g fill="currentColor"><circle cx="20" cy="21" r="1.7"/><circle cx="26.5" cy="22" r="1.7"/><circle cx="23" cy="27" r="1.7"/></g>
+      </symbol>
+
+      <!-- Cabai utuh -->
+      <symbol id="i-cabai-utuh" viewBox="0 0 122 52">
+        <path fill="var(--c1, #DC2626)" d="M20 12C50 4 92 14 114 40 84 36 40 44 18 28 12 24 12 15 20 12Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" d="M20 12C50 4 92 14 114 40 84 36 40 44 18 28 12 24 12 15 20 12Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" d="M18 14C13 10 9 6 4 6"/>
+        <path fill="none" stroke="var(--c2, #FAF5EB)" stroke-width="2.6" stroke-linecap="round" d="M36 17c20-2 38 4 54 14"/>
+      </symbol>
+
+      <!-- Bawang goreng -->
+      <symbol id="i-bawang" viewBox="0 0 62 38">
+        <path fill="var(--c1, #D97706)" d="M4 28C10 8 40 0 56 10 40 10 22 16 14 32Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M4 28C10 8 40 0 56 10 40 10 22 16 14 32Z"/>
+      </symbol>
+
+      <!-- Mangkuk nasi hangat + taburan -->
+      <symbol id="i-mangkuk" viewBox="0 0 400 336">
+        <g style="color:#1C1613">
+          <path fill="#FFFDF6" stroke="currentColor" stroke-width="6" stroke-linejoin="round" d="M48 188v-38C54 92 104 56 148 66c22-36 88-40 108-4 50-10 90 34 96 88v38Z"/>
+          <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M104 108l10-6M92 136l8-6M150 94l10 4M176 124l10 2M198 72l10-4M232 98l8 6M252 132l-10 4M282 102l10-4M304 130l8 4M214 142l9-3M132 140l9 3"/>
+          <use href="#i-teri" x="112" y="74" width="92" height="33" transform="rotate(-16 158 90)"/>
+          <use href="#i-teri" x="206" y="84" width="84" height="30" transform="rotate(22 248 99)"/>
+          <use href="#i-teri" x="150" y="112" width="80" height="29" transform="rotate(6 190 126)"/>
+          <use href="#i-cabai" x="238" y="58" width="30" height="30"/>
+          <use href="#i-cabai" x="118" y="118" width="26" height="26"/>
+          <use href="#i-bawang" x="268" y="118" width="40" height="24" transform="rotate(30 288 130)"/>
+        </g>
+        <path fill="var(--c1, #DC2626)" d="M24 150q176 36 352 0c0 112-84 156-176 156S24 262 24 150Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" d="M24 150q176 36 352 0c0 112-84 156-176 156S24 262 24 150Z"/>
+        <path fill="none" stroke="var(--c2, #FAF5EB)" stroke-width="5" stroke-linecap="round" d="M54 200q146 34 292 0M100 262q100 26 200 0"/>
+        <path fill="none" stroke="var(--c3, #F59E0B)" stroke-width="15" stroke-dasharray="5 13" d="M70 232q130 36 260 0"/>
+        <path fill="currentColor" d="M150 306h100l9 24H141Z"/>
+      </symbol>
+
+      <!-- Kemasan 1: sachet Saku -->
+      <symbol id="i-saku" viewBox="0 0 164 226">
+        <path fill="var(--c1, #F59E0B)" d="M18 14h124v192H18Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" d="M18 14h124v192H18Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="3 5" d="M18 36h124M18 184h124"/>
+        <path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M142 20l-9 5 9 5"/>
+        <g style="color:#1C1613">
+          <rect x="34" y="56" width="92" height="108" fill="#FAF5EB" stroke="currentColor" stroke-width="3"/>
+          <text x="80" y="84" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="18" fill="currentColor">Taburasa</text>
+          <text x="80" y="98" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="7.4" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="49" y="106" width="62" height="23"/>
+          <path stroke="currentColor" stroke-width="1.6" d="M42 138h76"/>
+          <text x="80" y="149" text-anchor="middle" font-family="'Space Mono', monospace" font-size="5.6" fill="currentColor">SIMPAN KERING &amp; SEJUK</text>
+          <text x="80" y="157" text-anchor="middle" font-family="'Space Mono', monospace" font-size="5.6" fill="currentColor">TANPA KULKAS</text>
+        </g>
+      </symbol>
+
+      <!-- Kemasan 2: standing pouch Reguler -->
+      <symbol id="i-pouch" viewBox="0 0 204 284">
+        <path fill="var(--c1, #F59E0B)" d="M34 18h132l16 236q-82 22-164 0Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M34 18h132l16 236q-82 22-164 0Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3" d="M32 46h136"/>
+        <path fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="2 5" d="M31 56h138"/>
+        <ellipse cx="100" cy="32" rx="13" ry="4.5" fill="var(--c2, #FAF5EB)" stroke="currentColor" stroke-width="3"/>
+        <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M24 234q76 20 152 0"/>
+        <g style="color:#1C1613">
+          <rect x="46" y="80" width="108" height="132" fill="#FAF5EB" stroke="currentColor" stroke-width="3.5"/>
+          <text x="100" y="112" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="22" fill="currentColor">Taburasa</text>
+          <text x="100" y="128" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="8.6" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="60" y="136" width="80" height="29"/>
+          <use href="#i-cabai" x="118" y="160" width="20" height="20"/>
+          <path stroke="currentColor" stroke-width="1.8" d="M56 184h88"/>
+          <text x="100" y="195" text-anchor="middle" font-family="'Space Mono', monospace" font-size="6.2" fill="currentColor">SIMPAN KERING &amp; SEJUK</text>
+          <text x="100" y="204" text-anchor="middle" font-family="'Space Mono', monospace" font-size="6.2" fill="currentColor">TUTUP RAPAT SETELAH DIBUKA</text>
+        </g>
+      </symbol>
+
+      <!-- Kemasan 3: toples Jumbo -->
+      <symbol id="i-toples" viewBox="0 0 224 284">
+        <path fill="var(--c2, #DC2626)" d="M54 12h112q6 0 6 6v30H48V18q0-6 6-6Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M54 12h112q6 0 6 6v30H48V18q0-6 6-6Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M66 20v20M82 20v20M98 20v20M114 20v20M130 20v20M146 20v20M162 20v20"/>
+        <path fill="var(--c1, #F9C55A)" d="M58 48h104v12q28 10 28 40v142q0 24-24 24H54q-24 0-24-24V100q0-30 28-40Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M58 48h104v12q28 10 28 40v142q0 24-24 24H54q-24 0-24-24V100q0-30 28-40Z"/>
+        <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+          <path d="M50 92l12-5M78 80l12 4M108 88l12-5M140 80l12 5M164 94l10-4M62 104l10 3M126 100l12 3"/>
+          <path d="M48 240l12-4M80 248l12 3M112 242l12-4M146 250l12-3M166 238l10 3"/>
+        </g>
+        <g style="color:#1C1613">
+          <rect x="42" y="116" width="136" height="112" fill="#FAF5EB" stroke="currentColor" stroke-width="3.5"/>
+          <text x="110" y="148" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="25" fill="currentColor">Taburasa</text>
+          <text x="110" y="164" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="9.6" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="66" y="170" width="88" height="32"/>
+          <path stroke="currentColor" stroke-width="1.8" d="M54 206h112"/>
+          <text x="110" y="218" text-anchor="middle" font-family="'Space Mono', monospace" font-size="6.6" fill="currentColor">SIMPAN KERING &amp; SEJUK · TUTUP RAPAT</text>
+        </g>
+      </symbol>
+
+      <!-- Toples Kecil / Sedang / Besar: satu viewBox yang sama (240x300) supaya
+           perbandingan ukurannya kelihatan, seperti toples bulat bertutup bening. -->
+      <symbol id="i-toples-kecil" viewBox="14 46 212 250">
+        <g transform="translate(0 -57.0)">
+        <path fill="#9A4A1C" d="M49.0 192h142q4 0 4 8v74q0 18-18 18H63.0q-18 0-18-18V200q0-8 4-8Z"/>
+        <clipPath id="i-toples-kecil-clip"><path d="M49.0 192h142q4 0 4 8v74q0 18-18 18H63.0q-18 0-18-18V200q0-8 4-8Z"/></clipPath>
+        <g clip-path="url(#i-toples-kecil-clip)">
+          <g stroke-width="3" stroke-linecap="round" fill="none"><path d="M65 277l9 3" stroke="#DC2626"/><path d="M159 239l8 -1" stroke="#DC2626"/><path d="M49 276l12 -1" stroke="#F59E0B"/><path d="M149 219l11 3" stroke="#F59E0B"/><path d="M180 195l10 -5" stroke="#DC2626"/><path d="M148 289l10 2" stroke="#DC2626"/><path d="M186 247l11 -2" stroke="#DC2626"/><path d="M188 285l12 -1" stroke="#F59E0B"/><path d="M73 291l8 4" stroke="#FCD34D"/><path d="M179 289l13 0" stroke="#5A2A10"/><path d="M170 259l11 -2" stroke="#DC2626"/><path d="M172 243l7 1" stroke="#F59E0B"/><path d="M157 232l9 2" stroke="#FCD34D"/><path d="M58 258l8 -4" stroke="#DC2626"/><path d="M101 265l9 -0" stroke="#5A2A10"/><path d="M134 231l10 -3" stroke="#F59E0B"/><path d="M161 246l8 4" stroke="#5A2A10"/><path d="M97 277l12 -1" stroke="#5A2A10"/><path d="M136 265l12 -1" stroke="#5A2A10"/><path d="M166 244l10 1" stroke="#F59E0B"/><path d="M117 228l13 1" stroke="#DC2626"/><path d="M118 228l10 -2" stroke="#5A2A10"/><path d="M163 225l12 1" stroke="#F59E0B"/><path d="M128 210l10 -4" stroke="#FCD34D"/><path d="M50 286l12 -4" stroke="#DC2626"/><path d="M47 268l8 -3" stroke="#5A2A10"/><path d="M73 221l9 -3" stroke="#F59E0B"/><path d="M143 257l11 -2" stroke="#DC2626"/><path d="M116 194l10 -1" stroke="#F59E0B"/><path d="M84 217l13 2" stroke="#5A2A10"/><path d="M110 290l9 -3" stroke="#F59E0B"/><path d="M153 208l11 2" stroke="#5A2A10"/><path d="M170 290l11 1" stroke="#DC2626"/><path d="M78 257l10 -1" stroke="#FCD34D"/><path d="M144 235l8 2" stroke="#F59E0B"/><path d="M176 223l9 4" stroke="#FCD34D"/><path d="M157 234l7 -2" stroke="#F59E0B"/><path d="M134 214l10 4" stroke="#5A2A10"/><path d="M121 230l8 -2" stroke="#DC2626"/><path d="M134 241l9 4" stroke="#5A2A10"/><path d="M120 225l12 4" stroke="#F59E0B"/><path d="M69 278l10 3" stroke="#F59E0B"/><path d="M96 213l12 2" stroke="#5A2A10"/><path d="M97 280l10 2" stroke="#5A2A10"/><path d="M80 265l8 -4" stroke="#5A2A10"/><path d="M77 268l12 1" stroke="#FCD34D"/><path d="M96 203l13 -3" stroke="#DC2626"/><path d="M65 247l7 -4" stroke="#F59E0B"/><path d="M102 291l8 -4" stroke="#F59E0B"/><path d="M137 270l10 -1" stroke="#F59E0B"/><path d="M130 287l9 -1" stroke="#5A2A10"/><path d="M184 238l12 -2" stroke="#FCD34D"/><path d="M47 259l8 -4" stroke="#F59E0B"/><path d="M73 271l8 1" stroke="#DC2626"/><path d="M70 216l8 2" stroke="#DC2626"/><path d="M166 246l10 3" stroke="#DC2626"/><path d="M92 213l7 -2" stroke="#FCD34D"/></g>
+          <path d="M59.0 206V270" stroke="#FFF7E6" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M49.0 192h142q4 0 4 8v74q0 18-18 18H63.0q-18 0-18-18V200q0-8 4-8Z"/>
+        <rect x="41.0" y="164" width="158" height="34" rx="9" fill="#DCE8EE" stroke="currentColor" stroke-width="4.5"/>
+        <path d="M53.0 173v16M65.2 173v16M77.4 173v16M89.5 173v16M101.7 173v16M113.9 173v16M126.1 173v16M138.3 173v16M150.5 173v16M162.6 173v16M174.8 173v16M187.0 173v16" stroke="#9FB7C3" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M51.0 170h71" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+        <g style="color:#1C1613">
+          <rect x="65.0" y="209.0" width="110" height="70.0" rx="6" fill="#FAF5EB" stroke="currentColor" stroke-width="3"/>
+          <text x="120" y="227.3" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="16.0" fill="currentColor">Taburasa</text>
+          <text x="120" y="236.4" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="6.1" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="93.4" y="241.0" width="53.3" height="19.2"/>
+          <rect x="103.3" y="262.3" width="33.5" height="11.4" rx="5.3" fill="#1C1613"/>
+          <text x="120" y="270.6" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="7.2" fill="#FAF5EB">100 g</text>
+        </g>
+        </g>
+      </symbol>
+      <symbol id="i-toples-sedang" viewBox="14 46 212 250">
+        <g transform="translate(0 -30.0)">
+        <path fill="#9A4A1C" d="M38.0 142h164q4 0 4 8v124q0 18-18 18H52.0q-18 0-18-18V150q0-8 4-8Z"/>
+        <clipPath id="i-toples-sedang-clip"><path d="M38.0 142h164q4 0 4 8v124q0 18-18 18H52.0q-18 0-18-18V150q0-8 4-8Z"/></clipPath>
+        <g clip-path="url(#i-toples-sedang-clip)">
+          <g stroke-width="3" stroke-linecap="round" fill="none"><path d="M198 284l8 -4" stroke="#F59E0B"/><path d="M161 242l11 -2" stroke="#5A2A10"/><path d="M40 244l11 5" stroke="#5A2A10"/><path d="M197 224l9 -1" stroke="#F59E0B"/><path d="M184 197l12 4" stroke="#DC2626"/><path d="M187 221l8 1" stroke="#F59E0B"/><path d="M64 168l9 0" stroke="#5A2A10"/><path d="M150 169l12 4" stroke="#5A2A10"/><path d="M190 256l9 3" stroke="#DC2626"/><path d="M62 255l10 2" stroke="#5A2A10"/><path d="M77 184l10 -0" stroke="#FCD34D"/><path d="M148 210l9 4" stroke="#5A2A10"/><path d="M158 215l9 -3" stroke="#F59E0B"/><path d="M185 234l10 3" stroke="#FCD34D"/><path d="M199 248l10 0" stroke="#5A2A10"/><path d="M135 189l10 -3" stroke="#5A2A10"/><path d="M186 260l7 -2" stroke="#F59E0B"/><path d="M205 158l7 1" stroke="#5A2A10"/><path d="M73 273l10 -4" stroke="#FCD34D"/><path d="M76 174l10 4" stroke="#F59E0B"/><path d="M44 196l7 -3" stroke="#F59E0B"/><path d="M198 146l7 2" stroke="#FCD34D"/><path d="M56 282l10 2" stroke="#F59E0B"/><path d="M100 148l8 5" stroke="#F59E0B"/><path d="M35 283l11 1" stroke="#FCD34D"/><path d="M92 147l12 -1" stroke="#F59E0B"/><path d="M189 255l11 4" stroke="#DC2626"/><path d="M199 156l12 2" stroke="#F59E0B"/><path d="M111 273l11 -4" stroke="#DC2626"/><path d="M118 191l9 4" stroke="#FCD34D"/><path d="M138 205l10 -5" stroke="#F59E0B"/><path d="M149 180l8 -4" stroke="#DC2626"/><path d="M143 218l13 5" stroke="#F59E0B"/><path d="M74 209l11 -2" stroke="#5A2A10"/><path d="M170 236l11 -1" stroke="#FCD34D"/><path d="M125 143l9 -5" stroke="#F59E0B"/><path d="M122 155l7 -4" stroke="#F59E0B"/><path d="M52 146l10 2" stroke="#5A2A10"/><path d="M144 174l13 4" stroke="#DC2626"/><path d="M107 145l12 1" stroke="#5A2A10"/><path d="M134 280l10 2" stroke="#F59E0B"/><path d="M123 280l9 1" stroke="#FCD34D"/><path d="M87 273l8 -1" stroke="#F59E0B"/><path d="M179 243l10 -5" stroke="#DC2626"/><path d="M144 212l11 4" stroke="#F59E0B"/><path d="M83 198l7 4" stroke="#DC2626"/><path d="M67 228l10 -1" stroke="#FCD34D"/><path d="M102 160l7 -4" stroke="#FCD34D"/><path d="M144 286l7 2" stroke="#DC2626"/><path d="M168 251l9 -0" stroke="#DC2626"/><path d="M58 198l12 -0" stroke="#DC2626"/><path d="M194 267l8 -2" stroke="#DC2626"/><path d="M137 224l11 2" stroke="#F59E0B"/><path d="M135 265l9 -4" stroke="#5A2A10"/><path d="M59 205l8 -4" stroke="#F59E0B"/><path d="M56 186l11 -3" stroke="#FCD34D"/><path d="M109 221l10 -4" stroke="#DC2626"/><path d="M51 219l9 2" stroke="#F59E0B"/><path d="M113 247l13 -1" stroke="#5A2A10"/><path d="M159 212l12 2" stroke="#DC2626"/><path d="M186 169l10 0" stroke="#DC2626"/><path d="M78 252l11 -1" stroke="#FCD34D"/><path d="M199 192l11 2" stroke="#F59E0B"/><path d="M126 170l9 3" stroke="#F59E0B"/><path d="M88 221l10 4" stroke="#F59E0B"/><path d="M174 145l11 4" stroke="#5A2A10"/><path d="M100 174l9 5" stroke="#5A2A10"/><path d="M166 172l11 2" stroke="#F59E0B"/><path d="M118 234l11 -5" stroke="#DC2626"/><path d="M78 227l8 -0" stroke="#F59E0B"/><path d="M94 278l11 0" stroke="#F59E0B"/><path d="M164 215l9 2" stroke="#FCD34D"/><path d="M185 211l11 5" stroke="#FCD34D"/><path d="M64 255l9 3" stroke="#F59E0B"/><path d="M43 217l11 5" stroke="#F59E0B"/><path d="M36 226l9 5" stroke="#5A2A10"/><path d="M180 227l11 -3" stroke="#DC2626"/><path d="M146 215l12 0" stroke="#F59E0B"/><path d="M78 189l13 -2" stroke="#FCD34D"/><path d="M146 201l8 3" stroke="#F59E0B"/><path d="M101 222l12 4" stroke="#F59E0B"/><path d="M87 177l8 -0" stroke="#FCD34D"/><path d="M45 159l12 2" stroke="#FCD34D"/><path d="M71 195l9 -2" stroke="#DC2626"/><path d="M110 186l13 4" stroke="#DC2626"/><path d="M204 174l8 -2" stroke="#F59E0B"/><path d="M115 255l8 3" stroke="#F59E0B"/><path d="M171 177l11 3" stroke="#DC2626"/><path d="M173 254l11 -2" stroke="#5A2A10"/><path d="M120 245l11 4" stroke="#FCD34D"/><path d="M125 238l9 -4" stroke="#DC2626"/><path d="M64 286l10 -1" stroke="#F59E0B"/><path d="M88 199l8 5" stroke="#F59E0B"/><path d="M96 280l12 4" stroke="#DC2626"/><path d="M35 190l11 3" stroke="#5A2A10"/><path d="M83 238l9 -3" stroke="#DC2626"/><path d="M50 163l9 -3" stroke="#DC2626"/><path d="M96 155l11 -3" stroke="#5A2A10"/><path d="M42 283l11 1" stroke="#F59E0B"/></g>
+          <path d="M48.0 156V270" stroke="#FFF7E6" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M38.0 142h164q4 0 4 8v124q0 18-18 18H52.0q-18 0-18-18V150q0-8 4-8Z"/>
+        <rect x="30.0" y="110" width="180" height="38" rx="9" fill="#DCE8EE" stroke="currentColor" stroke-width="4.5"/>
+        <path d="M42.0 119v20M56.2 119v20M70.4 119v20M84.5 119v20M98.7 119v20M112.9 119v20M127.1 119v20M141.3 119v20M155.5 119v20M169.6 119v20M183.8 119v20M198.0 119v20" stroke="#9FB7C3" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M40.0 116h81" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+        <g style="color:#1C1613">
+          <rect x="54.0" y="173.0" width="132" height="92.0" rx="6" fill="#FAF5EB" stroke="currentColor" stroke-width="3"/>
+          <text x="120" y="197.0" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="21.0" fill="currentColor">Taburasa</text>
+          <text x="120" y="209.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="8.0" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="85.0" y="215.0" width="70.0" height="25.2"/>
+          <rect x="98.0" y="243.0" width="44.0" height="15.0" rx="7.0" fill="#1C1613"/>
+          <text x="120" y="254.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="9.5" fill="#FAF5EB">200 g</text>
+        </g>
+        </g>
+      </symbol>
+      <symbol id="i-toples-besar" viewBox="14 46 212 250">
+        <g transform="translate(0 0.0)">
+        <path fill="#9A4A1C" d="M26.0 86h188q4 0 4 8v180q0 18-18 18H40.0q-18 0-18-18V94q0-8 4-8Z"/>
+        <clipPath id="i-toples-besar-clip"><path d="M26.0 86h188q4 0 4 8v180q0 18-18 18H40.0q-18 0-18-18V94q0-8 4-8Z"/></clipPath>
+        <g clip-path="url(#i-toples-besar-clip)">
+          <g stroke-width="3" stroke-linecap="round" fill="none"><path d="M69 198l11 -1" stroke="#5A2A10"/><path d="M35 89l9 3" stroke="#F59E0B"/><path d="M60 234l10 0" stroke="#DC2626"/><path d="M147 117l12 1" stroke="#5A2A10"/><path d="M98 89l8 3" stroke="#5A2A10"/><path d="M30 247l9 3" stroke="#5A2A10"/><path d="M163 267l13 2" stroke="#DC2626"/><path d="M165 205l8 5" stroke="#FCD34D"/><path d="M41 114l13 -3" stroke="#DC2626"/><path d="M175 262l12 -1" stroke="#5A2A10"/><path d="M91 207l12 1" stroke="#F59E0B"/><path d="M190 290l8 2" stroke="#FCD34D"/><path d="M211 272l11 1" stroke="#F59E0B"/><path d="M146 290l8 -2" stroke="#DC2626"/><path d="M189 290l12 -4" stroke="#DC2626"/><path d="M198 90l9 -1" stroke="#F59E0B"/><path d="M31 213l11 -5" stroke="#FCD34D"/><path d="M130 276l8 -2" stroke="#F59E0B"/><path d="M83 102l7 1" stroke="#F59E0B"/><path d="M212 146l11 -2" stroke="#FCD34D"/><path d="M84 283l9 4" stroke="#DC2626"/><path d="M192 166l11 4" stroke="#F59E0B"/><path d="M144 280l10 0" stroke="#F59E0B"/><path d="M206 176l9 -2" stroke="#FCD34D"/><path d="M24 172l7 1" stroke="#5A2A10"/><path d="M137 113l9 1" stroke="#FCD34D"/><path d="M155 159l11 2" stroke="#F59E0B"/><path d="M138 283l9 -5" stroke="#DC2626"/><path d="M81 210l8 -3" stroke="#FCD34D"/><path d="M187 140l8 3" stroke="#F59E0B"/><path d="M212 227l10 -4" stroke="#FCD34D"/><path d="M69 125l11 -1" stroke="#F59E0B"/><path d="M140 282l8 2" stroke="#F59E0B"/><path d="M38 239l10 -3" stroke="#FCD34D"/><path d="M66 111l8 0" stroke="#5A2A10"/><path d="M58 143l11 3" stroke="#5A2A10"/><path d="M90 113l12 -2" stroke="#FCD34D"/><path d="M113 217l10 -2" stroke="#F59E0B"/><path d="M202 118l13 -5" stroke="#5A2A10"/><path d="M215 175l13 5" stroke="#F59E0B"/><path d="M28 180l11 3" stroke="#FCD34D"/><path d="M129 269l12 4" stroke="#FCD34D"/><path d="M46 136l12 -5" stroke="#5A2A10"/><path d="M203 271l10 4" stroke="#F59E0B"/><path d="M116 111l8 0" stroke="#F59E0B"/><path d="M125 171l11 4" stroke="#FCD34D"/><path d="M47 286l12 0" stroke="#F59E0B"/><path d="M91 127l12 0" stroke="#F59E0B"/><path d="M69 142l8 4" stroke="#F59E0B"/><path d="M118 204l12 -1" stroke="#F59E0B"/><path d="M75 195l10 -1" stroke="#F59E0B"/><path d="M190 246l7 -5" stroke="#DC2626"/><path d="M213 262l10 -4" stroke="#FCD34D"/><path d="M53 101l9 -1" stroke="#FCD34D"/><path d="M93 125l8 -2" stroke="#5A2A10"/><path d="M23 235l10 3" stroke="#F59E0B"/><path d="M95 211l9 3" stroke="#F59E0B"/><path d="M144 175l10 -1" stroke="#FCD34D"/><path d="M104 229l8 -0" stroke="#5A2A10"/><path d="M75 208l8 3" stroke="#F59E0B"/><path d="M194 279l12 -1" stroke="#FCD34D"/><path d="M46 228l11 4" stroke="#5A2A10"/><path d="M177 224l10 2" stroke="#F59E0B"/><path d="M181 234l8 -0" stroke="#DC2626"/><path d="M31 105l12 -4" stroke="#F59E0B"/><path d="M183 156l7 4" stroke="#F59E0B"/><path d="M154 258l10 5" stroke="#F59E0B"/><path d="M29 244l11 0" stroke="#F59E0B"/><path d="M131 107l10 1" stroke="#5A2A10"/><path d="M57 102l11 5" stroke="#DC2626"/><path d="M143 241l9 -1" stroke="#DC2626"/><path d="M206 201l9 5" stroke="#F59E0B"/><path d="M213 171l8 2" stroke="#5A2A10"/><path d="M170 225l10 0" stroke="#DC2626"/><path d="M198 117l11 -4" stroke="#5A2A10"/><path d="M208 207l8 4" stroke="#F59E0B"/><path d="M51 192l12 4" stroke="#5A2A10"/><path d="M209 147l9 2" stroke="#5A2A10"/><path d="M137 141l7 -3" stroke="#DC2626"/><path d="M180 127l8 1" stroke="#DC2626"/><path d="M174 116l10 5" stroke="#5A2A10"/><path d="M62 206l11 4" stroke="#F59E0B"/><path d="M116 234l9 4" stroke="#F59E0B"/><path d="M114 133l11 -3" stroke="#F59E0B"/><path d="M210 262l8 -3" stroke="#FCD34D"/><path d="M49 214l7 2" stroke="#FCD34D"/><path d="M55 95l8 -3" stroke="#F59E0B"/><path d="M45 140l7 4" stroke="#DC2626"/><path d="M136 225l9 -5" stroke="#DC2626"/><path d="M96 102l11 1" stroke="#DC2626"/><path d="M99 198l9 -4" stroke="#DC2626"/><path d="M44 269l8 4" stroke="#FCD34D"/><path d="M155 162l11 -0" stroke="#FCD34D"/><path d="M43 281l10 -2" stroke="#5A2A10"/><path d="M44 188l11 -1" stroke="#5A2A10"/><path d="M167 219l8 2" stroke="#FCD34D"/><path d="M196 221l13 -4" stroke="#F59E0B"/><path d="M202 219l10 1" stroke="#FCD34D"/><path d="M149 180l8 -2" stroke="#F59E0B"/><path d="M43 123l10 1" stroke="#DC2626"/><path d="M92 141l12 -1" stroke="#F59E0B"/><path d="M116 142l10 2" stroke="#FCD34D"/><path d="M207 178l7 3" stroke="#DC2626"/><path d="M188 109l8 -2" stroke="#F59E0B"/><path d="M133 273l11 -4" stroke="#5A2A10"/><path d="M104 239l11 3" stroke="#5A2A10"/><path d="M141 263l10 3" stroke="#F59E0B"/><path d="M133 128l12 -2" stroke="#F59E0B"/><path d="M187 178l12 -1" stroke="#FCD34D"/><path d="M130 206l13 1" stroke="#FCD34D"/><path d="M198 224l8 -5" stroke="#F59E0B"/><path d="M43 242l8 -3" stroke="#DC2626"/><path d="M61 247l12 -3" stroke="#DC2626"/><path d="M44 144l8 2" stroke="#DC2626"/><path d="M177 214l9 -4" stroke="#F59E0B"/><path d="M121 189l9 -5" stroke="#FCD34D"/><path d="M193 229l12 -4" stroke="#5A2A10"/><path d="M174 93l13 -4" stroke="#F59E0B"/><path d="M205 263l12 -1" stroke="#DC2626"/><path d="M84 248l12 -1" stroke="#F59E0B"/><path d="M99 183l12 -4" stroke="#F59E0B"/><path d="M149 149l12 -0" stroke="#DC2626"/><path d="M108 180l9 -5" stroke="#FCD34D"/><path d="M110 160l13 -1" stroke="#F59E0B"/><path d="M73 162l10 4" stroke="#F59E0B"/><path d="M63 121l8 -1" stroke="#F59E0B"/><path d="M49 211l8 -1" stroke="#F59E0B"/><path d="M101 151l11 -5" stroke="#F59E0B"/><path d="M101 168l13 -5" stroke="#F59E0B"/><path d="M69 166l9 -3" stroke="#F59E0B"/><path d="M90 112l11 -4" stroke="#FCD34D"/><path d="M214 280l13 3" stroke="#DC2626"/><path d="M71 141l11 3" stroke="#FCD34D"/><path d="M84 98l8 -1" stroke="#5A2A10"/><path d="M23 92l8 -4" stroke="#F59E0B"/><path d="M116 125l9 0" stroke="#DC2626"/><path d="M89 185l11 -1" stroke="#DC2626"/><path d="M82 211l8 4" stroke="#FCD34D"/><path d="M58 171l10 0" stroke="#5A2A10"/><path d="M155 277l11 -3" stroke="#DC2626"/><path d="M186 200l9 4" stroke="#DC2626"/><path d="M108 178l9 2" stroke="#F59E0B"/><path d="M121 241l11 4" stroke="#DC2626"/><path d="M30 121l12 3" stroke="#F59E0B"/><path d="M171 226l8 -4" stroke="#F59E0B"/><path d="M194 266l12 -1" stroke="#FCD34D"/><path d="M217 86l12 -3" stroke="#F59E0B"/><path d="M88 150l12 -0" stroke="#F59E0B"/><path d="M69 96l11 -3" stroke="#5A2A10"/><path d="M215 109l8 -2" stroke="#5A2A10"/><path d="M123 190l9 4" stroke="#5A2A10"/><path d="M175 182l7 1" stroke="#F59E0B"/><path d="M139 263l13 -4" stroke="#FCD34D"/><path d="M39 182l12 -3" stroke="#5A2A10"/><path d="M43 186l11 2" stroke="#DC2626"/></g>
+          <path d="M36.0 100V270" stroke="#FFF7E6" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M26.0 86h188q4 0 4 8v180q0 18-18 18H40.0q-18 0-18-18V94q0-8 4-8Z"/>
+        <rect x="18.0" y="50" width="204" height="42" rx="9" fill="#DCE8EE" stroke="currentColor" stroke-width="4.5"/>
+        <path d="M30.0 59v24M46.4 59v24M62.7 59v24M79.1 59v24M95.5 59v24M111.8 59v24M128.2 59v24M144.5 59v24M160.9 59v24M177.3 59v24M193.6 59v24M210.0 59v24" stroke="#9FB7C3" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M28.0 56h92" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+        <g style="color:#1C1613">
+          <rect x="42.0" y="145.0" width="156" height="92.0" rx="6" fill="#FAF5EB" stroke="currentColor" stroke-width="3"/>
+          <text x="120" y="169.0" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="21.0" fill="currentColor">Taburasa</text>
+          <text x="120" y="181.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="8.0" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="85.0" y="187.0" width="70.0" height="25.2"/>
+          <rect x="98.0" y="215.0" width="44.0" height="15.0" rx="7.0" fill="#1C1613"/>
+          <text x="120" y="226.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="9.5" fill="#FAF5EB">300 g</text>
+        </g>
+        </g>
+      </symbol>
+      <!-- Versi "rak": toples berdiri sejajar di dasar (untuk kartu harga) -->
+      <symbol id="i-toples-kecil-rak" viewBox="14 46 212 250">
+        <path fill="#9A4A1C" d="M49.0 192h142q4 0 4 8v74q0 18-18 18H63.0q-18 0-18-18V200q0-8 4-8Z"/>
+        <clipPath id="i-toples-kecil-rak-clip"><path d="M49.0 192h142q4 0 4 8v74q0 18-18 18H63.0q-18 0-18-18V200q0-8 4-8Z"/></clipPath>
+        <g clip-path="url(#i-toples-kecil-rak-clip)">
+          <g stroke-width="3" stroke-linecap="round" fill="none"><path d="M65 277l9 3" stroke="#DC2626"/><path d="M159 239l8 -1" stroke="#DC2626"/><path d="M49 276l12 -1" stroke="#F59E0B"/><path d="M149 219l11 3" stroke="#F59E0B"/><path d="M180 195l10 -5" stroke="#DC2626"/><path d="M148 289l10 2" stroke="#DC2626"/><path d="M186 247l11 -2" stroke="#DC2626"/><path d="M188 285l12 -1" stroke="#F59E0B"/><path d="M73 291l8 4" stroke="#FCD34D"/><path d="M179 289l13 0" stroke="#5A2A10"/><path d="M170 259l11 -2" stroke="#DC2626"/><path d="M172 243l7 1" stroke="#F59E0B"/><path d="M157 232l9 2" stroke="#FCD34D"/><path d="M58 258l8 -4" stroke="#DC2626"/><path d="M101 265l9 -0" stroke="#5A2A10"/><path d="M134 231l10 -3" stroke="#F59E0B"/><path d="M161 246l8 4" stroke="#5A2A10"/><path d="M97 277l12 -1" stroke="#5A2A10"/><path d="M136 265l12 -1" stroke="#5A2A10"/><path d="M166 244l10 1" stroke="#F59E0B"/><path d="M117 228l13 1" stroke="#DC2626"/><path d="M118 228l10 -2" stroke="#5A2A10"/><path d="M163 225l12 1" stroke="#F59E0B"/><path d="M128 210l10 -4" stroke="#FCD34D"/><path d="M50 286l12 -4" stroke="#DC2626"/><path d="M47 268l8 -3" stroke="#5A2A10"/><path d="M73 221l9 -3" stroke="#F59E0B"/><path d="M143 257l11 -2" stroke="#DC2626"/><path d="M116 194l10 -1" stroke="#F59E0B"/><path d="M84 217l13 2" stroke="#5A2A10"/><path d="M110 290l9 -3" stroke="#F59E0B"/><path d="M153 208l11 2" stroke="#5A2A10"/><path d="M170 290l11 1" stroke="#DC2626"/><path d="M78 257l10 -1" stroke="#FCD34D"/><path d="M144 235l8 2" stroke="#F59E0B"/><path d="M176 223l9 4" stroke="#FCD34D"/><path d="M157 234l7 -2" stroke="#F59E0B"/><path d="M134 214l10 4" stroke="#5A2A10"/><path d="M121 230l8 -2" stroke="#DC2626"/><path d="M134 241l9 4" stroke="#5A2A10"/><path d="M120 225l12 4" stroke="#F59E0B"/><path d="M69 278l10 3" stroke="#F59E0B"/><path d="M96 213l12 2" stroke="#5A2A10"/><path d="M97 280l10 2" stroke="#5A2A10"/><path d="M80 265l8 -4" stroke="#5A2A10"/><path d="M77 268l12 1" stroke="#FCD34D"/><path d="M96 203l13 -3" stroke="#DC2626"/><path d="M65 247l7 -4" stroke="#F59E0B"/><path d="M102 291l8 -4" stroke="#F59E0B"/><path d="M137 270l10 -1" stroke="#F59E0B"/><path d="M130 287l9 -1" stroke="#5A2A10"/><path d="M184 238l12 -2" stroke="#FCD34D"/><path d="M47 259l8 -4" stroke="#F59E0B"/><path d="M73 271l8 1" stroke="#DC2626"/><path d="M70 216l8 2" stroke="#DC2626"/><path d="M166 246l10 3" stroke="#DC2626"/><path d="M92 213l7 -2" stroke="#FCD34D"/></g>
+          <path d="M59.0 206V270" stroke="#FFF7E6" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M49.0 192h142q4 0 4 8v74q0 18-18 18H63.0q-18 0-18-18V200q0-8 4-8Z"/>
+        <rect x="41.0" y="164" width="158" height="34" rx="9" fill="#DCE8EE" stroke="currentColor" stroke-width="4.5"/>
+        <path d="M53.0 173v16M65.2 173v16M77.4 173v16M89.5 173v16M101.7 173v16M113.9 173v16M126.1 173v16M138.3 173v16M150.5 173v16M162.6 173v16M174.8 173v16M187.0 173v16" stroke="#9FB7C3" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M51.0 170h71" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+        <g style="color:#1C1613">
+          <rect x="65.0" y="209.0" width="110" height="70.0" rx="6" fill="#FAF5EB" stroke="currentColor" stroke-width="3"/>
+          <text x="120" y="227.3" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="16.0" fill="currentColor">Taburasa</text>
+          <text x="120" y="236.4" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="6.1" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="93.4" y="241.0" width="53.3" height="19.2"/>
+          <rect x="103.3" y="262.3" width="33.5" height="11.4" rx="5.3" fill="#1C1613"/>
+          <text x="120" y="270.6" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="7.2" fill="#FAF5EB">100 g</text>
+        </g>
+      </symbol>
+      <symbol id="i-toples-sedang-rak" viewBox="14 46 212 250">
+        <path fill="#9A4A1C" d="M38.0 142h164q4 0 4 8v124q0 18-18 18H52.0q-18 0-18-18V150q0-8 4-8Z"/>
+        <clipPath id="i-toples-sedang-rak-clip"><path d="M38.0 142h164q4 0 4 8v124q0 18-18 18H52.0q-18 0-18-18V150q0-8 4-8Z"/></clipPath>
+        <g clip-path="url(#i-toples-sedang-rak-clip)">
+          <g stroke-width="3" stroke-linecap="round" fill="none"><path d="M198 284l8 -4" stroke="#F59E0B"/><path d="M161 242l11 -2" stroke="#5A2A10"/><path d="M40 244l11 5" stroke="#5A2A10"/><path d="M197 224l9 -1" stroke="#F59E0B"/><path d="M184 197l12 4" stroke="#DC2626"/><path d="M187 221l8 1" stroke="#F59E0B"/><path d="M64 168l9 0" stroke="#5A2A10"/><path d="M150 169l12 4" stroke="#5A2A10"/><path d="M190 256l9 3" stroke="#DC2626"/><path d="M62 255l10 2" stroke="#5A2A10"/><path d="M77 184l10 -0" stroke="#FCD34D"/><path d="M148 210l9 4" stroke="#5A2A10"/><path d="M158 215l9 -3" stroke="#F59E0B"/><path d="M185 234l10 3" stroke="#FCD34D"/><path d="M199 248l10 0" stroke="#5A2A10"/><path d="M135 189l10 -3" stroke="#5A2A10"/><path d="M186 260l7 -2" stroke="#F59E0B"/><path d="M205 158l7 1" stroke="#5A2A10"/><path d="M73 273l10 -4" stroke="#FCD34D"/><path d="M76 174l10 4" stroke="#F59E0B"/><path d="M44 196l7 -3" stroke="#F59E0B"/><path d="M198 146l7 2" stroke="#FCD34D"/><path d="M56 282l10 2" stroke="#F59E0B"/><path d="M100 148l8 5" stroke="#F59E0B"/><path d="M35 283l11 1" stroke="#FCD34D"/><path d="M92 147l12 -1" stroke="#F59E0B"/><path d="M189 255l11 4" stroke="#DC2626"/><path d="M199 156l12 2" stroke="#F59E0B"/><path d="M111 273l11 -4" stroke="#DC2626"/><path d="M118 191l9 4" stroke="#FCD34D"/><path d="M138 205l10 -5" stroke="#F59E0B"/><path d="M149 180l8 -4" stroke="#DC2626"/><path d="M143 218l13 5" stroke="#F59E0B"/><path d="M74 209l11 -2" stroke="#5A2A10"/><path d="M170 236l11 -1" stroke="#FCD34D"/><path d="M125 143l9 -5" stroke="#F59E0B"/><path d="M122 155l7 -4" stroke="#F59E0B"/><path d="M52 146l10 2" stroke="#5A2A10"/><path d="M144 174l13 4" stroke="#DC2626"/><path d="M107 145l12 1" stroke="#5A2A10"/><path d="M134 280l10 2" stroke="#F59E0B"/><path d="M123 280l9 1" stroke="#FCD34D"/><path d="M87 273l8 -1" stroke="#F59E0B"/><path d="M179 243l10 -5" stroke="#DC2626"/><path d="M144 212l11 4" stroke="#F59E0B"/><path d="M83 198l7 4" stroke="#DC2626"/><path d="M67 228l10 -1" stroke="#FCD34D"/><path d="M102 160l7 -4" stroke="#FCD34D"/><path d="M144 286l7 2" stroke="#DC2626"/><path d="M168 251l9 -0" stroke="#DC2626"/><path d="M58 198l12 -0" stroke="#DC2626"/><path d="M194 267l8 -2" stroke="#DC2626"/><path d="M137 224l11 2" stroke="#F59E0B"/><path d="M135 265l9 -4" stroke="#5A2A10"/><path d="M59 205l8 -4" stroke="#F59E0B"/><path d="M56 186l11 -3" stroke="#FCD34D"/><path d="M109 221l10 -4" stroke="#DC2626"/><path d="M51 219l9 2" stroke="#F59E0B"/><path d="M113 247l13 -1" stroke="#5A2A10"/><path d="M159 212l12 2" stroke="#DC2626"/><path d="M186 169l10 0" stroke="#DC2626"/><path d="M78 252l11 -1" stroke="#FCD34D"/><path d="M199 192l11 2" stroke="#F59E0B"/><path d="M126 170l9 3" stroke="#F59E0B"/><path d="M88 221l10 4" stroke="#F59E0B"/><path d="M174 145l11 4" stroke="#5A2A10"/><path d="M100 174l9 5" stroke="#5A2A10"/><path d="M166 172l11 2" stroke="#F59E0B"/><path d="M118 234l11 -5" stroke="#DC2626"/><path d="M78 227l8 -0" stroke="#F59E0B"/><path d="M94 278l11 0" stroke="#F59E0B"/><path d="M164 215l9 2" stroke="#FCD34D"/><path d="M185 211l11 5" stroke="#FCD34D"/><path d="M64 255l9 3" stroke="#F59E0B"/><path d="M43 217l11 5" stroke="#F59E0B"/><path d="M36 226l9 5" stroke="#5A2A10"/><path d="M180 227l11 -3" stroke="#DC2626"/><path d="M146 215l12 0" stroke="#F59E0B"/><path d="M78 189l13 -2" stroke="#FCD34D"/><path d="M146 201l8 3" stroke="#F59E0B"/><path d="M101 222l12 4" stroke="#F59E0B"/><path d="M87 177l8 -0" stroke="#FCD34D"/><path d="M45 159l12 2" stroke="#FCD34D"/><path d="M71 195l9 -2" stroke="#DC2626"/><path d="M110 186l13 4" stroke="#DC2626"/><path d="M204 174l8 -2" stroke="#F59E0B"/><path d="M115 255l8 3" stroke="#F59E0B"/><path d="M171 177l11 3" stroke="#DC2626"/><path d="M173 254l11 -2" stroke="#5A2A10"/><path d="M120 245l11 4" stroke="#FCD34D"/><path d="M125 238l9 -4" stroke="#DC2626"/><path d="M64 286l10 -1" stroke="#F59E0B"/><path d="M88 199l8 5" stroke="#F59E0B"/><path d="M96 280l12 4" stroke="#DC2626"/><path d="M35 190l11 3" stroke="#5A2A10"/><path d="M83 238l9 -3" stroke="#DC2626"/><path d="M50 163l9 -3" stroke="#DC2626"/><path d="M96 155l11 -3" stroke="#5A2A10"/><path d="M42 283l11 1" stroke="#F59E0B"/></g>
+          <path d="M48.0 156V270" stroke="#FFF7E6" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M38.0 142h164q4 0 4 8v124q0 18-18 18H52.0q-18 0-18-18V150q0-8 4-8Z"/>
+        <rect x="30.0" y="110" width="180" height="38" rx="9" fill="#DCE8EE" stroke="currentColor" stroke-width="4.5"/>
+        <path d="M42.0 119v20M56.2 119v20M70.4 119v20M84.5 119v20M98.7 119v20M112.9 119v20M127.1 119v20M141.3 119v20M155.5 119v20M169.6 119v20M183.8 119v20M198.0 119v20" stroke="#9FB7C3" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M40.0 116h81" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+        <g style="color:#1C1613">
+          <rect x="54.0" y="173.0" width="132" height="92.0" rx="6" fill="#FAF5EB" stroke="currentColor" stroke-width="3"/>
+          <text x="120" y="197.0" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="21.0" fill="currentColor">Taburasa</text>
+          <text x="120" y="209.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="8.0" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="85.0" y="215.0" width="70.0" height="25.2"/>
+          <rect x="98.0" y="243.0" width="44.0" height="15.0" rx="7.0" fill="#1C1613"/>
+          <text x="120" y="254.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="9.5" fill="#FAF5EB">200 g</text>
+        </g>
+      </symbol>
+      <symbol id="i-toples-besar-rak" viewBox="14 46 212 250">
+        <path fill="#9A4A1C" d="M26.0 86h188q4 0 4 8v180q0 18-18 18H40.0q-18 0-18-18V94q0-8 4-8Z"/>
+        <clipPath id="i-toples-besar-rak-clip"><path d="M26.0 86h188q4 0 4 8v180q0 18-18 18H40.0q-18 0-18-18V94q0-8 4-8Z"/></clipPath>
+        <g clip-path="url(#i-toples-besar-rak-clip)">
+          <g stroke-width="3" stroke-linecap="round" fill="none"><path d="M69 198l11 -1" stroke="#5A2A10"/><path d="M35 89l9 3" stroke="#F59E0B"/><path d="M60 234l10 0" stroke="#DC2626"/><path d="M147 117l12 1" stroke="#5A2A10"/><path d="M98 89l8 3" stroke="#5A2A10"/><path d="M30 247l9 3" stroke="#5A2A10"/><path d="M163 267l13 2" stroke="#DC2626"/><path d="M165 205l8 5" stroke="#FCD34D"/><path d="M41 114l13 -3" stroke="#DC2626"/><path d="M175 262l12 -1" stroke="#5A2A10"/><path d="M91 207l12 1" stroke="#F59E0B"/><path d="M190 290l8 2" stroke="#FCD34D"/><path d="M211 272l11 1" stroke="#F59E0B"/><path d="M146 290l8 -2" stroke="#DC2626"/><path d="M189 290l12 -4" stroke="#DC2626"/><path d="M198 90l9 -1" stroke="#F59E0B"/><path d="M31 213l11 -5" stroke="#FCD34D"/><path d="M130 276l8 -2" stroke="#F59E0B"/><path d="M83 102l7 1" stroke="#F59E0B"/><path d="M212 146l11 -2" stroke="#FCD34D"/><path d="M84 283l9 4" stroke="#DC2626"/><path d="M192 166l11 4" stroke="#F59E0B"/><path d="M144 280l10 0" stroke="#F59E0B"/><path d="M206 176l9 -2" stroke="#FCD34D"/><path d="M24 172l7 1" stroke="#5A2A10"/><path d="M137 113l9 1" stroke="#FCD34D"/><path d="M155 159l11 2" stroke="#F59E0B"/><path d="M138 283l9 -5" stroke="#DC2626"/><path d="M81 210l8 -3" stroke="#FCD34D"/><path d="M187 140l8 3" stroke="#F59E0B"/><path d="M212 227l10 -4" stroke="#FCD34D"/><path d="M69 125l11 -1" stroke="#F59E0B"/><path d="M140 282l8 2" stroke="#F59E0B"/><path d="M38 239l10 -3" stroke="#FCD34D"/><path d="M66 111l8 0" stroke="#5A2A10"/><path d="M58 143l11 3" stroke="#5A2A10"/><path d="M90 113l12 -2" stroke="#FCD34D"/><path d="M113 217l10 -2" stroke="#F59E0B"/><path d="M202 118l13 -5" stroke="#5A2A10"/><path d="M215 175l13 5" stroke="#F59E0B"/><path d="M28 180l11 3" stroke="#FCD34D"/><path d="M129 269l12 4" stroke="#FCD34D"/><path d="M46 136l12 -5" stroke="#5A2A10"/><path d="M203 271l10 4" stroke="#F59E0B"/><path d="M116 111l8 0" stroke="#F59E0B"/><path d="M125 171l11 4" stroke="#FCD34D"/><path d="M47 286l12 0" stroke="#F59E0B"/><path d="M91 127l12 0" stroke="#F59E0B"/><path d="M69 142l8 4" stroke="#F59E0B"/><path d="M118 204l12 -1" stroke="#F59E0B"/><path d="M75 195l10 -1" stroke="#F59E0B"/><path d="M190 246l7 -5" stroke="#DC2626"/><path d="M213 262l10 -4" stroke="#FCD34D"/><path d="M53 101l9 -1" stroke="#FCD34D"/><path d="M93 125l8 -2" stroke="#5A2A10"/><path d="M23 235l10 3" stroke="#F59E0B"/><path d="M95 211l9 3" stroke="#F59E0B"/><path d="M144 175l10 -1" stroke="#FCD34D"/><path d="M104 229l8 -0" stroke="#5A2A10"/><path d="M75 208l8 3" stroke="#F59E0B"/><path d="M194 279l12 -1" stroke="#FCD34D"/><path d="M46 228l11 4" stroke="#5A2A10"/><path d="M177 224l10 2" stroke="#F59E0B"/><path d="M181 234l8 -0" stroke="#DC2626"/><path d="M31 105l12 -4" stroke="#F59E0B"/><path d="M183 156l7 4" stroke="#F59E0B"/><path d="M154 258l10 5" stroke="#F59E0B"/><path d="M29 244l11 0" stroke="#F59E0B"/><path d="M131 107l10 1" stroke="#5A2A10"/><path d="M57 102l11 5" stroke="#DC2626"/><path d="M143 241l9 -1" stroke="#DC2626"/><path d="M206 201l9 5" stroke="#F59E0B"/><path d="M213 171l8 2" stroke="#5A2A10"/><path d="M170 225l10 0" stroke="#DC2626"/><path d="M198 117l11 -4" stroke="#5A2A10"/><path d="M208 207l8 4" stroke="#F59E0B"/><path d="M51 192l12 4" stroke="#5A2A10"/><path d="M209 147l9 2" stroke="#5A2A10"/><path d="M137 141l7 -3" stroke="#DC2626"/><path d="M180 127l8 1" stroke="#DC2626"/><path d="M174 116l10 5" stroke="#5A2A10"/><path d="M62 206l11 4" stroke="#F59E0B"/><path d="M116 234l9 4" stroke="#F59E0B"/><path d="M114 133l11 -3" stroke="#F59E0B"/><path d="M210 262l8 -3" stroke="#FCD34D"/><path d="M49 214l7 2" stroke="#FCD34D"/><path d="M55 95l8 -3" stroke="#F59E0B"/><path d="M45 140l7 4" stroke="#DC2626"/><path d="M136 225l9 -5" stroke="#DC2626"/><path d="M96 102l11 1" stroke="#DC2626"/><path d="M99 198l9 -4" stroke="#DC2626"/><path d="M44 269l8 4" stroke="#FCD34D"/><path d="M155 162l11 -0" stroke="#FCD34D"/><path d="M43 281l10 -2" stroke="#5A2A10"/><path d="M44 188l11 -1" stroke="#5A2A10"/><path d="M167 219l8 2" stroke="#FCD34D"/><path d="M196 221l13 -4" stroke="#F59E0B"/><path d="M202 219l10 1" stroke="#FCD34D"/><path d="M149 180l8 -2" stroke="#F59E0B"/><path d="M43 123l10 1" stroke="#DC2626"/><path d="M92 141l12 -1" stroke="#F59E0B"/><path d="M116 142l10 2" stroke="#FCD34D"/><path d="M207 178l7 3" stroke="#DC2626"/><path d="M188 109l8 -2" stroke="#F59E0B"/><path d="M133 273l11 -4" stroke="#5A2A10"/><path d="M104 239l11 3" stroke="#5A2A10"/><path d="M141 263l10 3" stroke="#F59E0B"/><path d="M133 128l12 -2" stroke="#F59E0B"/><path d="M187 178l12 -1" stroke="#FCD34D"/><path d="M130 206l13 1" stroke="#FCD34D"/><path d="M198 224l8 -5" stroke="#F59E0B"/><path d="M43 242l8 -3" stroke="#DC2626"/><path d="M61 247l12 -3" stroke="#DC2626"/><path d="M44 144l8 2" stroke="#DC2626"/><path d="M177 214l9 -4" stroke="#F59E0B"/><path d="M121 189l9 -5" stroke="#FCD34D"/><path d="M193 229l12 -4" stroke="#5A2A10"/><path d="M174 93l13 -4" stroke="#F59E0B"/><path d="M205 263l12 -1" stroke="#DC2626"/><path d="M84 248l12 -1" stroke="#F59E0B"/><path d="M99 183l12 -4" stroke="#F59E0B"/><path d="M149 149l12 -0" stroke="#DC2626"/><path d="M108 180l9 -5" stroke="#FCD34D"/><path d="M110 160l13 -1" stroke="#F59E0B"/><path d="M73 162l10 4" stroke="#F59E0B"/><path d="M63 121l8 -1" stroke="#F59E0B"/><path d="M49 211l8 -1" stroke="#F59E0B"/><path d="M101 151l11 -5" stroke="#F59E0B"/><path d="M101 168l13 -5" stroke="#F59E0B"/><path d="M69 166l9 -3" stroke="#F59E0B"/><path d="M90 112l11 -4" stroke="#FCD34D"/><path d="M214 280l13 3" stroke="#DC2626"/><path d="M71 141l11 3" stroke="#FCD34D"/><path d="M84 98l8 -1" stroke="#5A2A10"/><path d="M23 92l8 -4" stroke="#F59E0B"/><path d="M116 125l9 0" stroke="#DC2626"/><path d="M89 185l11 -1" stroke="#DC2626"/><path d="M82 211l8 4" stroke="#FCD34D"/><path d="M58 171l10 0" stroke="#5A2A10"/><path d="M155 277l11 -3" stroke="#DC2626"/><path d="M186 200l9 4" stroke="#DC2626"/><path d="M108 178l9 2" stroke="#F59E0B"/><path d="M121 241l11 4" stroke="#DC2626"/><path d="M30 121l12 3" stroke="#F59E0B"/><path d="M171 226l8 -4" stroke="#F59E0B"/><path d="M194 266l12 -1" stroke="#FCD34D"/><path d="M217 86l12 -3" stroke="#F59E0B"/><path d="M88 150l12 -0" stroke="#F59E0B"/><path d="M69 96l11 -3" stroke="#5A2A10"/><path d="M215 109l8 -2" stroke="#5A2A10"/><path d="M123 190l9 4" stroke="#5A2A10"/><path d="M175 182l7 1" stroke="#F59E0B"/><path d="M139 263l13 -4" stroke="#FCD34D"/><path d="M39 182l12 -3" stroke="#5A2A10"/><path d="M43 186l11 2" stroke="#DC2626"/></g>
+          <path d="M36.0 100V270" stroke="#FFF7E6" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+        </g>
+        <path fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" d="M26.0 86h188q4 0 4 8v180q0 18-18 18H40.0q-18 0-18-18V94q0-8 4-8Z"/>
+        <rect x="18.0" y="50" width="204" height="42" rx="9" fill="#DCE8EE" stroke="currentColor" stroke-width="4.5"/>
+        <path d="M30.0 59v24M46.4 59v24M62.7 59v24M79.1 59v24M95.5 59v24M111.8 59v24M128.2 59v24M144.5 59v24M160.9 59v24M177.3 59v24M193.6 59v24M210.0 59v24" stroke="#9FB7C3" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M28.0 56h92" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+        <g style="color:#1C1613">
+          <rect x="42.0" y="145.0" width="156" height="92.0" rx="6" fill="#FAF5EB" stroke="currentColor" stroke-width="3"/>
+          <text x="120" y="169.0" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="21.0" fill="currentColor">Taburasa</text>
+          <text x="120" y="181.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="8.0" fill="currentColor">TERI TABUR MEDAN</text>
+          <use href="#i-teri" x="85.0" y="187.0" width="70.0" height="25.2"/>
+          <rect x="98.0" y="215.0" width="44.0" height="15.0" rx="7.0" fill="#1C1613"/>
+          <text x="120" y="226.0" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="9.5" fill="#FAF5EB">300 g</text>
+        </g>
+      </symbol>
+      <!-- Kemasan 4: Paket Hemat (1 pouch + 3 saku, diikat pita) -->
+      <symbol id="i-paket" viewBox="0 0 320 300">
+        <use href="#i-saku" x="6" y="62" width="132" height="182" transform="rotate(-15 72 153)"/>
+        <use href="#i-saku" x="182" y="62" width="132" height="182" transform="rotate(15 248 153)"/>
+        <use href="#i-saku" x="98" y="4" width="124" height="171" transform="rotate(4 160 90)"/>
+        <use href="#i-pouch" x="72" y="40" width="176" height="245"/>
+        <path fill="var(--c2, #DC2626)" d="M14 214l292-26v42L14 256Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" d="M14 214l292-26v42L14 256Z"/>
+        <text x="160" y="232" text-anchor="middle" transform="rotate(-5.1 160 222)" font-family="'Space Mono', monospace" font-weight="700" font-size="19" letter-spacing="3" fill="#FAF5EB">PAKET HEMAT</text>
+      </symbol>
+
+      <!-- Kompor dicoret -->
+      <symbol id="i-kompor" viewBox="0 0 210 160">
+        <path fill="var(--c1, #F59E0B)" d="M104 14c16 18 26 30 26 46a26 26 0 0 1-52 0c0-12 7-19 12-28 4 9 8 8 14-18Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" d="M104 14c16 18 26 30 26 46a26 26 0 0 1-52 0c0-12 7-19 12-28 4 9 8 8 14-18Z"/>
+        <path fill="var(--c2, #F2E8D5)" d="M34 96h140v46H34Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" d="M34 96h140v46H34Z"/>
+        <path stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M50 90h108"/>
+        <circle cx="68" cy="119" r="8" fill="currentColor"/><circle cx="140" cy="119" r="8" fill="currentColor"/>
+        <path stroke="var(--c3, #FAF5EB)" stroke-width="22" stroke-linecap="round" d="M26 146L184 16"/>
+        <path stroke="#DC2626" stroke-width="13" stroke-linecap="round" d="M26 146L184 16"/>
+      </symbol>
+
+      <!-- Laptop nugas -->
+      <symbol id="i-laptop" viewBox="0 0 270 190">
+        <path fill="var(--c1, #F59E0B)" d="M40 14h190v122H40Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" d="M40 14h190v122H40Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" d="M62 42h92M62 62h138M62 82h70M62 102h112"/>
+        <path fill="currentColor" d="M12 142h246l-16 30H28Z"/>
+        <path stroke="var(--c2, #1C1613)" stroke-width="4" stroke-linecap="round" d="M112 157h46"/>
+      </symbol>
+
+      <!-- Matahari pagi -->
+      <symbol id="i-pagi" viewBox="0 0 48 48">
+        <circle cx="24" cy="24" r="9" fill="currentColor"/>
+        <path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" d="M24 3v7M24 38v7M3 24h7M38 24h7M9 9l5 5M34 34l5 5M39 9l-5 5M14 34l-5 5"/>
+      </symbol>
+
+      <!-- Bulan malam -->
+      <symbol id="i-malam" viewBox="0 0 48 48">
+        <path fill="currentColor" d="M31 5a20 20 0 1 0 12 26A16 16 0 0 1 31 5Z"/>
+        <path fill="currentColor" d="M37 8l1.6 3.6L42 13l-3.4 1.6L37 18l-1.4-3.4L32 13l3.6-1.4Z"/>
+      </symbol>
+
+      <!-- Balon chat (ikon generik untuk tombol pesan) -->
+      <symbol id="i-chat" viewBox="0 0 28 28">
+        <path fill="currentColor" fill-rule="evenodd" d="M14 2.5C7.4 2.5 2.5 7 2.5 12.8c0 2.3.8 4.4 2.2 6.1L3 25.5l6.5-2.1c1.4.5 2.9.8 4.5.8 6.6 0 11.5-4.6 11.5-10.4S20.6 2.5 14 2.5Zm-4.2 8.6h8.4v2.2H9.8Zm0 3.7h5.8V17H9.8Z"/>
+      </symbol>
+
+      <!-- Panah ke bawah (FAQ) -->
+      <symbol id="i-panah" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 9l7 7 7-7"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- =====================================================================
+       PRELOADER — hitung 0–100 + taburan, lalu tersingkap seperti tirai
+       ===================================================================== -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__panel preloader__panel--emas"></div>
+    <div class="preloader__panel preloader__panel--arang">
+      <div class="preloader__rain">
+        <svg style="--x:8%;--w:74px;--t:1.5s;--dl:-.2s;--r:-24deg"><use href="#i-teri"/></svg>
+        <svg style="--x:22%;--w:26px;--t:1.9s;--dl:-1.1s;--r:10deg"><use href="#i-cabai"/></svg>
+        <svg style="--x:34%;--w:60px;--t:1.3s;--dl:-.7s;--r:38deg"><use href="#i-teri"/></svg>
+        <svg style="--x:47%;--w:38px;--t:2.1s;--dl:-.4s;--r:-12deg"><use href="#i-bawang"/></svg>
+        <svg style="--x:58%;--w:82px;--t:1.6s;--dl:-1.3s;--r:64deg"><use href="#i-teri"/></svg>
+        <svg style="--x:70%;--w:24px;--t:1.8s;--dl:-.9s;--r:0deg"><use href="#i-cabai"/></svg>
+        <svg style="--x:80%;--w:56px;--t:1.4s;--dl:-.1s;--r:-48deg"><use href="#i-teri"/></svg>
+        <svg style="--x:91%;--w:36px;--t:2s;--dl:-1.6s;--r:22deg"><use href="#i-bawang"/></svg>
+      </div>
+      <p class="preloader__text">Menyiapkan kerenyahan<span class="preloader__dots"><i>.</i><i>.</i><i>.</i></span></p>
+      <p class="preloader__num"><span data-preloader-num>000</span><small>%</small></p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       HEADER
+       ===================================================================== -->
+  <header class="site-header" data-header>
+    <div class="wrap site-header__in">
+      <a class="logo" href="#top" aria-label="Taburasa, kembali ke atas halaman">
+        Taburasa
+        <svg class="logo__teri" aria-hidden="true"><use href="#i-teri"/></svg>
+      </a>
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#mode">Lauk atau camilan</a>
+        <a href="#kenapa">Kenapa Taburasa</a>
+        <a href="#pesan">Pilih ukuran</a>
+        <a href="#faq">Tanya jawab</a>
+      </nav>
+      <a class="cart-link" href="#pesan" aria-label="Lihat struk pesanan">
+        Struk <span class="cart-link__n" data-count>0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================================================================
+         A. HERO
+         =================================================================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero__in">
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span class="line__in" style="--i:0">Nasi hangat</span></span>
+          <span class="line line--geser"><span class="line__in" style="--i:1">doang?</span></span>
+          <span class="line line--cap"><span class="line__in" style="--i:2">Taburin aja.</span></span>
+        </h1>
+
+        <div class="hero__art" data-hero-art aria-hidden="true">
+          <div class="hero__disc"></div>
+          <svg class="hero__pouch"><use href="#i-pouch"/></svg>
+          <div class="hero__bowl">
+            <svg class="steam" viewBox="0 0 120 84"><path d="M22 80c-16-18 16-30 0-50"/><path d="M60 70c-16-18 16-30 0-50"/><path d="M98 80c-16-18 16-30 0-50"/></svg>
+            <svg class="hero__bowl-svg" viewBox="0 0 400 336"><use href="#i-mangkuk"/></svg>
+          </div>
+
+          <!-- Taburan: --x/--y posisi, --w lebar, --r rotasi awal,
+               --d kedalaman parallax, --k arah & laju putar saat scroll, --n urutan jatuh -->
+          <span class="bit" style="--x:4%;--y:9%;--w:24%;--r:-26deg;--d:1.3;--k:.5;--n:0"><span class="bit__drop"><svg viewBox="0 0 122 44"><use href="#i-teri"/></svg></span></span>
+          <span class="bit" style="--x:30%;--y:1%;--w:19%;--r:16deg;--d:.8;--k:-.7;--n:3"><span class="bit__drop"><svg viewBox="0 0 122 44"><use href="#i-teri"/></svg></span></span>
+          <span class="bit" style="--x:50%;--y:17%;--w:21%;--r:-42deg;--d:1.6;--k:.9;--n:1"><span class="bit__drop"><svg viewBox="0 0 122 44"><use href="#i-teri"/></svg></span></span>
+          <span class="bit" style="--x:20%;--y:29%;--w:17%;--r:58deg;--d:.6;--k:-.4;--n:5"><span class="bit__drop"><svg viewBox="0 0 122 44"><use href="#i-teri"/></svg></span></span>
+          <span class="bit" style="--x:42%;--y:35%;--w:17%;--r:-8deg;--d:1;--k:.6;--n:7"><span class="bit__drop"><svg viewBox="0 0 122 44"><use href="#i-teri"/></svg></span></span>
+          <span class="bit" style="--x:-3%;--y:46%;--w:16%;--r:78deg;--d:1.2;--k:-.6;--n:9"><span class="bit__drop"><svg viewBox="0 0 122 44"><use href="#i-teri"/></svg></span></span>
+          <span class="bit" style="--x:82%;--y:72%;--w:17%;--r:-58deg;--d:.9;--k:.5;--n:11"><span class="bit__drop"><svg viewBox="0 0 122 44"><use href="#i-teri"/></svg></span></span>
+
+          <span class="bit" style="--x:17%;--y:20%;--w:8%;--r:0deg;--d:1.8;--k:1.3;--n:2"><span class="bit__drop"><svg viewBox="0 0 48 48"><use href="#i-cabai"/></svg></span></span>
+          <span class="bit" style="--x:58%;--y:5%;--w:7%;--r:0deg;--d:.7;--k:-1.1;--n:6"><span class="bit__drop"><svg viewBox="0 0 48 48"><use href="#i-cabai"/></svg></span></span>
+          <span class="bit" style="--x:37%;--y:22%;--w:6%;--r:0deg;--d:1.4;--k:.8;--n:10"><span class="bit__drop"><svg viewBox="0 0 48 48"><use href="#i-cabai"/></svg></span></span>
+          <span class="bit" style="--x:88%;--y:58%;--w:17%;--r:-28deg;--d:1.1;--k:.4;--n:12"><span class="bit__drop"><svg viewBox="0 0 122 52"><use href="#i-cabai-utuh"/></svg></span></span>
+
+          <span class="bit" style="--x:41%;--y:10%;--w:10%;--r:20deg;--d:.9;--k:-.9;--n:4"><span class="bit__drop"><svg viewBox="0 0 62 38"><use href="#i-bawang"/></svg></span></span>
+          <span class="bit" style="--x:5%;--y:33%;--w:9%;--r:-32deg;--d:1.4;--k:.7;--n:8"><span class="bit__drop"><svg viewBox="0 0 62 38"><use href="#i-bawang"/></svg></span></span>
+          <span class="bit" style="--x:57%;--y:31%;--w:9%;--r:72deg;--d:.7;--k:-.5;--n:13"><span class="bit__drop"><svg viewBox="0 0 62 38"><use href="#i-bawang"/></svg></span></span>
+        </div>
+
+        <div class="hero__copy">
+          <p class="hero__sub">Teri Tabur Medan asli yang renyah, gurih, dan tahan disimpan tanpa kulkas. Teman makan di rumah, bekal ke kantor, stok anak kos, sampai oleh-oleh khas Medan buat keluarga.</p>
+          <div class="hero__cta">
+            <a class="btn btn--merah" href="#pesan">Rakit pesanan</a>
+            <a class="btn btn--polos" href="#mode">Lihat cara menikmatinya</a>
+          </div>
+          <p class="hero__fakta">Mulai <strong data-harga-min>Rp15.000</strong>. COD area Bandung, atau kirim ke luar kota.</p>
+        </div>
+      </div>
+
+      <!-- Marquee: grup kedua digandakan otomatis oleh js/animations.js -->
+      <div class="marquee" aria-label="Teri Medan asli. Lauk, camilan, dan oleh-oleh. Kemasan food grade tahan simpan. COD area Bandung dan kirim luar kota. Anti ribet tanpa kompor.">
+        <div class="marquee__track" data-marquee aria-hidden="true">
+          <div class="marquee__group">
+            <span>Teri Medan asli</span><i>★</i>
+            <span>Lauk, camilan &amp; oleh-oleh</span><i>★</i>
+            <span>Kemasan food grade tahan simpan</span><i>★</i>
+            <span>COD Bandung / kirim luar kota</span><i>★</i>
+            <span>Anti ribet tanpa kompor</span><i>★</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         B. DUAL-MODE SWITCHER
+         =================================================================== -->
+    <section class="mode" id="mode" data-mode="lauk" aria-labelledby="mode-title">
+      <div class="mode__wash" aria-hidden="true"></div>
+      <div class="wrap mode__in">
+        <header class="mode__head" data-reveal>
+          <h2 class="mode__title" id="mode-title">Satu toples, banyak momen.</h2>
+          <p class="mode__lead">Geser tuasnya, lihat Taburasa menemani dua waktu yang paling sering bikin lapar.</p>
+        </header>
+
+        <div class="switch" role="tablist" aria-label="Pilih mode pakai Taburasa" data-switch data-reveal>
+          <span class="switch__thumb" aria-hidden="true"></span>
+          <button class="switch__opt" type="button" role="tab" id="tab-lauk" aria-controls="panel-lauk" aria-selected="true" data-mode="lauk">
+            <svg class="switch__icon" aria-hidden="true"><use href="#i-pagi"/></svg>
+            <span class="switch__label"><span class="switch__time">07.00</span><span class="switch__name">Lauk &amp; bekal</span></span>
+          </button>
+          <button class="switch__opt" type="button" role="tab" id="tab-camilan" aria-controls="panel-camilan" aria-selected="false" tabindex="-1" data-mode="camilan">
+            <svg class="switch__icon" aria-hidden="true"><use href="#i-malam"/></svg>
+            <span class="switch__label"><span class="switch__time">22.00</span><span class="switch__name">Camilan malam</span></span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Lauk darurat -->
+        <div class="mode__panel" id="panel-lauk" role="tabpanel" aria-labelledby="tab-lauk" data-mode="lauk" tabindex="0">
+          <div class="mode__text">
+            <p class="mode__when" style="--i:0">Jam 7 pagi, buru-buru berangkat</p>
+            <h3 class="mode__h" style="--i:1">Mau kerja atau kuliah, belum sempat masak.</h3>
+            <p class="mode__p" style="--i:2">Nasi hangat dari rumah, rice cooker, atau warung, tabur Taburasa, selesai. Cocok jadi lauk sarapan, isi bekal kantor, atau teman makan siang di meja kerja. Nggak perlu kompor, wajan, atau cucian.</p>
+
+            <ol class="steps" style="--i:3" aria-label="Cara makan">
+              <li>Buka kemasan</li>
+              <li>Tabur di nasi hangat</li>
+              <li>Makan</li>
+            </ol>
+            <p class="stopwatch" style="--i:4">Waktu masak <b><span data-stopwatch>5,0</span> detik</b></p>
+
+            <div class="sim" style="--i:5">
+              <p class="sim__title">Hitung-hitungan sekali makan</p>
+              <dl class="sim__rows">
+                <div><dt>Nasi putih hangat</dt><dd data-sim="nasi">Rp4.000</dd></div>
+                <div><dt>1 tabur Taburasa <span data-sim="gram">(±10 g)</span></dt><dd data-sim="tabur">Rp3.500</dd></div>
+                <div class="sim__sum"><dt>Sekali makan</dt><dd data-sim="makan">Rp7.500</dd></div>
+                <div class="sim__vs"><dt>Makan di warung</dt><dd data-sim="warung">±Rp15.000</dd></div>
+                <div class="sim__save"><dt>Hemat sekali makan</dt><dd data-sim="selisih">Rp7.500</dd></div>
+              </dl>
+              <p class="sim__note">Simulasi dari harga <span data-sim="acuan">Ukuran Kecil</span>. Harga nasi dan warung tiap daerah bisa beda.</p>
+            </div>
+          </div>
+
+          <div class="mode__art mode__art--lauk" aria-hidden="true">
+            <div class="mode__sun"></div>
+            <svg class="steam" viewBox="0 0 120 84"><path d="M22 80c-16-18 16-30 0-50"/><path d="M60 70c-16-18 16-30 0-50"/><path d="M98 80c-16-18 16-30 0-50"/></svg>
+            <svg class="mode__bowl" viewBox="0 0 400 336"><use href="#i-mangkuk"/></svg>
+            <svg class="mode__sachet" viewBox="0 0 164 226"><use href="#i-saku"/></svg>
+            <svg class="mode__jam" viewBox="0 0 120 130">
+              <g class="mode__jam-badan">
+                <path d="M18 34a20 20 0 0 1 30-18" fill="#DC2626" stroke="#1C1613" stroke-width="5" stroke-linejoin="round"/>
+                <path d="M102 34a20 20 0 0 0-30-18" fill="#DC2626" stroke="#1C1613" stroke-width="5" stroke-linejoin="round"/>
+                <path d="M30 108l-10 16M90 108l10 16" stroke="#1C1613" stroke-width="6" stroke-linecap="round"/>
+                <rect x="54" y="8" width="12" height="10" rx="3" fill="#1C1613"/>
+                <circle cx="60" cy="68" r="46" fill="#FAF5EB" stroke="#1C1613" stroke-width="6"/>
+                <circle cx="60" cy="68" r="38" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="3 9.9"/>
+                <text x="60" y="44" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">12</text>
+                <text x="91" y="72" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">3</text>
+                <text x="60" y="100" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">6</text>
+                <text x="29" y="72" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">9</text>
+                <g class="jarum jarum--jam"><path d="M60 68V48" stroke="#1C1613" stroke-width="6" stroke-linecap="round"/></g>
+                <g class="jarum jarum--menit"><path d="M60 68h24" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/></g>
+                <circle cx="60" cy="68" r="5" fill="#1C1613"/>
+              </g>
+              <g class="mode__jam-getar" stroke="#1C1613" stroke-width="4" stroke-linecap="round" fill="none">
+                <path d="M6 20l-5-6M4 46H-4M114 20l5-6M116 46h8"/>
+              </g>
+            </svg>
+            <svg class="mode__ngebut" viewBox="0 0 80 60" fill="none" stroke="#1C1613" stroke-width="5" stroke-linecap="round"><path d="M8 12h40M2 30h56M14 48h34"/></svg>
+            <svg class="mode__bekal" viewBox="0 0 150 96">
+              <rect x="6" y="30" width="138" height="58" rx="12" fill="#F59E0B" stroke="#1C1613" stroke-width="5"/>
+              <rect x="2" y="18" width="146" height="20" rx="8" fill="#DC2626" stroke="#1C1613" stroke-width="5"/>
+              <path d="M60 18c0-12 30-12 30 0" fill="none" stroke="#1C1613" stroke-width="5" stroke-linecap="round"/>
+              <rect x="40" y="48" width="70" height="26" rx="4" fill="#FAF5EB" stroke="#1C1613" stroke-width="3"/>
+              <text x="75" y="66" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">BEKAL</text>
+            </svg>
+            <svg class="mode__taburan" style="--x:50%;--dl:0s;--r:-20deg" viewBox="0 0 122 44"><use href="#i-teri"/></svg><svg class="mode__taburan" style="--x:58%;--dl:0.5s;--r:30deg" viewBox="0 0 122 44"><use href="#i-teri"/></svg><svg class="mode__taburan" style="--x:45%;--dl:1.0s;--r:10deg" viewBox="0 0 122 44"><use href="#i-teri"/></svg><svg class="mode__taburan" style="--x:54%;--dl:1.5s;--r:-40deg" viewBox="0 0 122 44"><use href="#i-teri"/></svg>
+          </div>
+        </div>
+
+        <!-- Panel 2: Camilan nugas -->
+        <div class="mode__panel" id="panel-camilan" role="tabpanel" aria-labelledby="tab-camilan" data-mode="camilan" tabindex="0" hidden>
+          <div class="mode__text">
+            <p class="mode__when" style="--i:0">Jam 10 malam, kerjaan belum kelar</p>
+            <h3 class="mode__h" style="--i:1">Lembur, nugas, atau nonton bareng, mulut butuh kerjaan.</h3>
+            <p class="mode__p" style="--i:2">Buka toplesnya, taruh di samping laptop atau di tengah meja. Renyah langsung dari kemasan food grade, jadi nggak perlu piring. Tutup lagi rapat-rapat, besok lanjut.</p>
+
+            <ul class="moments" style="--i:3" aria-label="Cocok untuk">
+              <li>Lembur laporan akhir bulan</li>
+              <li>Nugas atau revisi skripsi</li>
+              <li>Kumpul keluarga dan nonton bareng</li>
+            </ul>
+
+            <div class="sim sim--malam" style="--i:4">
+              <p class="sim__title">Teman begadang</p>
+              <dl class="sim__rows">
+                <div><dt>Piring kotor</dt><dd>0</dd></div>
+                <div><dt>Kompor menyala</dt><dd>0</dd></div>
+                <div class="sim__sum"><dt>Satu Toples Kecil</dt><dd data-sim="kali">±10 kali ngemil</dd></div>
+              </dl>
+              <p class="sim__note">Dihitung dari <span data-sim="gram-polos">±10 g</span> sekali ambil. Kalau lagi dikejar deadline, biasanya lebih.</p>
+            </div>
+          </div>
+
+          <div class="mode__art mode__art--camilan" aria-hidden="true">
+            <svg class="mode__malam" viewBox="0 0 400 344">
+              <g class="mode__bulan">
+                <circle cx="292" cy="112" r="98" fill="#E9DCC0"/>
+                <circle cx="252" cy="78" r="16" fill="#D9C9A6"/><circle cx="330" cy="62" r="9" fill="#D9C9A6"/><circle cx="344" cy="150" r="13" fill="#D9C9A6"/><circle cx="236" cy="150" r="7" fill="#D9C9A6"/>
+              </g>
+              <g class="mode__remah"><use href="#i-teri" x="214" y="44" width="34" height="12.3" transform="rotate(-20 231 50)"/></g>
+              <g class="mode__remah mode__remah--2"><use href="#i-teri" x="306" y="26" width="30" height="10.8" transform="rotate(18 321 31)"/></g>
+              <g class="mode__remah"><use href="#i-teri" x="350" y="70" width="26" height="9.4" transform="rotate(-30 363 75)"/></g>
+              <path class="bintang" style="transform-origin:176px 26px" d="M176 19Q177.26 24.74 183 26Q177.26 27.26 176 33Q174.74 27.26 169 26Q174.74 24.74 176 19Z" fill="#F2E8D5"/><path class="bintang bintang--2" style="transform-origin:30px 170px" d="M30 164Q31.08 168.92 36 170Q31.08 171.08 30 176Q28.92 171.08 24 170Q28.92 168.92 30 164Z" fill="#F59E0B"/><path class="bintang" style="transform-origin:392px 232px" d="M392 226Q393.08 230.92 398 232Q393.08 233.08 392 238Q390.92 233.08 386 232Q390.92 230.92 392 226Z" fill="#F2E8D5"/><path class="bintang bintang--2" style="transform-origin:156px 104px" d="M156 99.5Q156.81 103.19 160.5 104Q156.81 104.81 156 108.5Q155.19 104.81 151.5 104Q155.19 103.19 156 99.5Z" fill="#F2E8D5"/><path class="bintang" style="transform-origin:20px 26px" d="M20 22Q20.72 25.28 24 26Q20.72 26.72 20 30Q19.28 26.72 16 26Q19.28 25.28 20 22Z" fill="#F2E8D5"/>
+
+              <g transform="translate(72 70)">
+                <circle r="50" fill="#FAF5EB" stroke="#1C1613" stroke-width="6"/>
+                <circle r="41" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="3 10.6"/>
+                <text y="-25" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">12</text>
+                <text x="31" y="4" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">3</text>
+                <text y="33" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">6</text>
+                <text x="-31" y="4" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">9</text>
+                <path d="M0 0L-19-11" stroke="#1C1613" stroke-width="6" stroke-linecap="round"/>
+                <path d="M0 0V-17" stroke="#1C1613" stroke-width="4" stroke-linecap="round"/>
+                <g class="jarum jarum--detik"><path d="M0 6V-34" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/></g>
+                <circle r="5" fill="#1C1613"/>
+              </g>
+
+              <rect x="22" y="122" width="222" height="146" rx="12" fill="#CFC3B0" stroke="#1C1613" stroke-width="6"/>
+              <rect class="mode__layar" x="36" y="136" width="194" height="118" rx="4" fill="#7CC4EE"/>
+              <path d="M36 226l44-34 30 22 30-20 44 30 46-26v56H36Z" fill="#3D7FB0"/>
+              <circle cx="190" cy="164" r="12" fill="#F59E0B"/>
+              <rect x="48" y="240" width="170" height="5" rx="2.5" fill="#FAF5EB" opacity=".5"/>
+              <rect class="mode__progres" x="48" y="240" width="170" height="5" rx="2.5" fill="#DC2626"/>
+              <path d="M4 268h258l-20 26H24Z" fill="#B8AC98" stroke="#1C1613" stroke-width="6" stroke-linejoin="round"/>
+              <path d="M110 281h46" stroke="#1C1613" stroke-width="5" stroke-linecap="round"/>
+
+              <g transform="rotate(5 310 150)"><use href="#i-toples-sedang" x="250" y="78" width="122" height="143.9" style="color:#1C1613"/></g>
+
+              <g class="mode__uap-kopi" fill="none" stroke="#F2E8D5" stroke-width="4.5" stroke-linecap="round"><path d="M324 254c-7-8 7-13 0-22"/><path d="M344 254c-7-8 7-13 0-22"/></g>
+              <g transform="translate(0 4) rotate(-5 335 296)">
+                <path d="M366 270q24 0 24 18t-24 18" fill="none" stroke="#1C1613" stroke-width="7"/>
+                <path d="M366 270q24 0 24 18t-24 18" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+                <rect x="298" y="254" width="72" height="80" rx="12" fill="#DC2626" stroke="#1C1613" stroke-width="5"/>
+                <path d="M298 268h72" stroke="#1C1613" stroke-width="3"/>
+                <rect x="310" y="284" width="48" height="26" rx="4" fill="#FAF5EB" stroke="#1C1613" stroke-width="3"/>
+                <text x="334" y="302" text-anchor="middle" font-family="'Space Mono', monospace" font-weight="700" font-size="11" fill="#1C1613">KOPI</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         C. KENAPA ANAK KOS WAJIB PUNYA TABURASA (BENTO)
+         =================================================================== -->
+    <section class="alasan" id="kenapa" aria-labelledby="alasan-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title" id="alasan-title">Kenapa Taburasa cocok buat semua?</h2>
+          <p class="section-lead">Buat yang sibuk kerja, anak kos, keluarga di rumah, sampai yang lagi cari oleh-oleh khas Medan.</p>
+        </header>
+
+        <ul class="bento">
+          <li class="bento__cell bento__cell--a" data-reveal style="--i:0">
+            <article class="card card--arang" data-tilt>
+              <svg class="card__kompor" viewBox="0 0 210 160" aria-hidden="true"><use href="#i-kompor"/></svg>
+              <div class="card__body">
+                <h3 class="card__title">Tanpa kompor, tanpa ribet</h3>
+                <p>Nggak sempat masak atau nggak ada dapur? Aman. Taburasa siap santap langsung dari kemasan, di rumah, di kantor, atau di kos. Nggak ada yang perlu dipanaskan, digoreng, atau dicuci.</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento__cell bento__cell--b" data-reveal style="--i:1">
+            <article class="card card--emas" data-tilt>
+              <div class="card__body">
+                <h3 class="card__title">Awet dan aman dibawa jauh</h3>
+                <p>Kemasan food grade yang higienis dan kedap udara, tahan disimpan tanpa kulkas. Pas jadi oleh-oleh khas Medan, dibawa pulang atau dikirim ke luar kota.</p>
+              </div>
+              <div class="label-tag" role="img" aria-label="Contoh label kemasan: simpan di tempat kering dan sejuk tanpa kulkas, tutup rapat setelah dibuka, tanggal baik digunakan sebelum tercetak di kemasan.">
+                <p class="label-tag__brand">Taburasa / Teri Tabur Medan</p>
+                <dl>
+                  <div><dt>Simpan</dt><dd>Kering &amp; sejuk, tanpa kulkas</dd></div>
+                  <div><dt>Dibuka</dt><dd>Tutup rapat, sendok kering</dd></div>
+                  <div><dt>Baik sebelum</dt><dd>Lihat cetakan kemasan</dd></div>
+                </dl>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento__cell bento__cell--c" data-reveal style="--i:2">
+            <article class="card card--krem" data-tilt>
+              <div class="card__duo" aria-hidden="true">
+                <svg viewBox="0 0 400 336"><use href="#i-mangkuk"/></svg>
+                <span>atau</span>
+                <svg viewBox="0 0 204 284"><use href="#i-pouch"/></svg>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Digado bisa, ditabur bisa</h3>
+                <p>Mau dimakan langsung sebagai camilan, ditabur di atas nasi, mi, atau bubur, sama-sama juara.</p>
+              </div>
+            </article>
+          </li>
+
+          <li class="bento__cell bento__cell--d" data-reveal style="--i:3">
+            <article class="card card--merah" data-tilt>
+              <div class="card__body">
+                <h3 class="card__title">Ada ukuran buat semua kebutuhan</h3>
+                <p>Saku buat coba rasa, Kecil buat stok pribadi, Sedang buat keluarga, Besar buat oleh-oleh atau dibagi-bagi.</p>
+                <a class="card__link" href="#pesan">Pilih ukuranmu</a>
+              </div>
+              <ul class="lineup" aria-label="Harga tiap ukuran">
+                <li><svg viewBox="-6 0 164 226" aria-hidden="true"><use href="#i-saku"/></svg><span>Saku</span><b data-harga="saku">Rp15.000</b></li>
+                <li><svg viewBox="0 0 212 250" aria-hidden="true"><use href="#i-toples-kecil-rak"/></svg><span>Kecil</span><b data-harga="kecil">Rp35.000</b></li>
+                <li><svg viewBox="0 0 212 250" aria-hidden="true"><use href="#i-toples-sedang-rak"/></svg><span>Sedang</span><b data-harga="sedang">Rp65.000</b></li>
+                <li><svg viewBox="0 0 212 250" aria-hidden="true"><use href="#i-toples-besar-rak"/></svg><span>Besar</span><b data-harga="besar">Rp90.000</b></li>
+              </ul>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         D. KATALOG + RAKIT PAKET KOS + STRUK
+         =================================================================== -->
+    <section class="pesan" id="pesan" aria-labelledby="pesan-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title" id="pesan-title">Rakit pesananmu.</h2>
+          <p class="section-lead">Pilih ukuran, tentukan cara ambil dan bayar. Struknya jadi sendiri, tinggal kirim ke WhatsApp admin.</p>
+        </header>
+
+        <div class="pesan__grid">
+          <div class="pesan__kiri">
+            <section class="langkah" aria-labelledby="l1">
+              <h3 class="langkah__title" id="l1"><span class="langkah__no">1</span> Pilih ukuran</h3>
+              <ul class="katalog" id="katalog" data-katalog>
+                <!-- diisi js/order-builder.js dari js/data.js -->
+              </ul>
+              <noscript><p class="noscript">Katalog interaktif butuh JavaScript. Kamu tetap bisa pesan langsung lewat WhatsApp di 0813-1273-2274.</p></noscript>
+            </section>
+
+            <section class="langkah" aria-labelledby="l2">
+              <h3 class="langkah__title" id="l2"><span class="langkah__no">2</span> Mau diantar, dikirim, atau diambil?</h3>
+              <div class="opsi" role="radiogroup" aria-labelledby="l2" data-opsi="kirim"></div>
+            </section>
+
+            <section class="langkah" aria-labelledby="l3">
+              <h3 class="langkah__title" id="l3"><span class="langkah__no">3</span> Bayarnya pakai apa?</h3>
+              <div class="opsi opsi--3" role="radiogroup" aria-labelledby="l3" data-opsi="bayar"></div>
+            </section>
+          </div>
+
+          <!-- Struk: sidebar lengket di desktop, laci bawah di HP -->
+          <aside class="struk" id="struk" aria-label="Struk pesanan Taburasa" data-struk>
+            <div class="struk__kertas" data-struk-kertas>
+              <button class="struk__tutup" type="button" data-struk-tutup aria-label="Tutup struk">Tutup</button>
+
+              <header class="struk__kop">
+                <p class="struk__brand">Taburasa</p>
+                <p class="struk__sub">Teri Tabur Medan</p>
+                <p class="struk__meta"><span data-struk-no>No. TBR-0000</span><span data-struk-waktu></span></p>
+              </header>
+
+              <ul class="struk__item" data-struk-item aria-live="polite"></ul>
+
+              <dl class="struk__total">
+                <div><dt>Subtotal</dt><dd data-struk-subtotal>Rp0</dd></div>
+                <div><dt data-struk-kirim-label>Ongkir</dt><dd data-struk-ongkir>Gratis</dd></div>
+                <div class="struk__grand"><dt>Total estimasi</dt><dd data-struk-grand data-val="0">Rp0</dd></div>
+              </dl>
+
+              <p class="struk__hemat" data-struk-hemat-baris hidden>Sudah hemat <b data-struk-hemat>Rp0</b> dibanding beli satuan</p>
+
+              <dl class="struk__pilihan">
+                <div><dt>Ambil</dt><dd data-struk-kirim>—</dd></div>
+                <div><dt>Bayar</dt><dd data-struk-bayar>—</dd></div>
+              </dl>
+
+              <div class="struk__isian">
+                <label class="isian">
+                  <span>Nama <b class="isian__wajib" aria-hidden="true">*</b></span>
+                  <input type="text" name="nama" autocomplete="given-name" maxlength="40" placeholder="Biar admin tahu manggilnya" data-isian="nama" aria-required="true">
+                </label>
+                <label class="isian">
+                  <span data-label-alamat>Alamat <b class="isian__wajib" aria-hidden="true">*</b></span>
+                  <textarea name="catatan" rows="2" maxlength="160" placeholder="Alamat lengkap dan patokan" data-ph-alamat="Alamat lengkap dan patokan" data-ph-catatan="Jam ambil atau pesan untuk admin" aria-required="true" data-isian="catatan"></textarea>
+                </label>
+              </div>
+
+              <a class="btn btn--merah btn--lebar struk__wa" role="button" target="_blank" rel="noopener" aria-disabled="true" data-wa-pesan>
+                <svg aria-hidden="true"><use href="#i-chat"/></svg>
+                Pesan via WhatsApp
+              </a>
+              <p class="struk__hint" role="status" data-struk-hint>Pilih minimal satu ukuran, lalu isi nama dan alamat. Setelah itu struknya bisa dikirim.</p>
+
+              <div class="struk__barcode" aria-hidden="true"></div>
+              <p class="struk__salam">Terima kasih. Selamat nabur!</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         E. ULASAN + JAMINAN + FAQ
+         =================================================================== -->
+    <section class="bukti" id="ulasan" aria-labelledby="bukti-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <h2 class="section-title" id="bukti-title">Kata mereka yang sudah nabur.</h2>
+          <p class="section-lead" data-ulasan-lead>Soal rasa teri Medannya, praktisnya, dan pengirimannya.</p>
+        </header>
+      </div>
+
+      <ul class="chat-list" data-ulasan>
+        <!-- diisi js/animations.js dari js/data.js -->
+      </ul>
+
+      <div class="wrap">
+        <p class="bukti__ajak" data-reveal>
+          Sudah coba Taburasa?
+          <a data-wa-ulasan href="https://wa.me/6281312732274" target="_blank" rel="noopener">Kirim ulasanmu lewat WhatsApp</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="faq__kiri">
+          <h2 class="section-title" id="faq-title" data-reveal>Yang biasa ditanyain sebelum pesan.</h2>
+
+          <ul class="jaminan" aria-label="Jaminan Taburasa">
+            <li data-reveal style="--i:0"><b>Kemasan food grade</b><span>Kedap udara dan berlabel lengkap</span></li>
+            <li data-reveal style="--i:1"><b>Bahan halal</b><span>Teri, bawang, cabai, minyak nabati</span></li>
+            <li data-reveal style="--i:2"><b>Dimasak batch kecil</b><span>Sedikit-sedikit biar selalu baru</span></li>
+            <li data-reveal style="--i:3"><b>Dikonfirmasi admin</b><span>Stok dan jadwal dicek sebelum kamu bayar</span></li>
+          </ul>
+        </div>
+
+        <div class="faq__list" data-faq>
+          <div class="faq__item" data-reveal style="--i:0">
+            <h3><button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-1" id="faq-q1">Kemasannya aman buat makanan?<svg aria-hidden="true"><use href="#i-panah"/></svg></button></h3>
+            <div class="faq__a" id="faq-1" role="region" aria-labelledby="faq-q1"><div class="faq__a-in">
+              <p>Aman. Semua ukuran pakai kemasan food grade. Saku memakai sachet berlapis dengan seal rapat, sedangkan Kecil, Sedang, dan Besar memakai toples food grade bertutup rapat.</p>
+              <p>Tiap kemasan ditempeli label berisi komposisi, berat bersih, tanggal produksi, dan cara simpan.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item" data-reveal style="--i:1">
+            <h3><button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-2" id="faq-q2">Halal dan bersih nggak produksinya?<svg aria-hidden="true"><use href="#i-panah"/></svg></button></h3>
+            <div class="faq__a" id="faq-2" role="region" aria-labelledby="faq-q2"><div class="faq__a-in">
+              <p>Bahan yang dipakai halal: teri Medan, bawang, cabai, gula, garam, dan minyak nabati.</p>
+              <p>Dimasak dalam batch kecil di dapur yang dibersihkan sebelum dan sesudah produksi, lalu dikemas memakai sarung tangan dan penutup kepala.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item" data-reveal style="--i:2">
+            <h3><button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-3" id="faq-q3">Gimana cara simpan biar tetap renyah?<svg aria-hidden="true"><use href="#i-panah"/></svg></button></h3>
+            <div class="faq__a" id="faq-3" role="region" aria-labelledby="faq-q3"><div class="faq__a-in">
+              <p>Simpan di tempat kering dan sejuk, jauh dari sinar matahari langsung. Nggak perlu kulkas.</p>
+              <p>Setelah dibuka, tutup lagi rapat-rapat dan ambil pakai sendok kering. Tanggal baik digunakan sebelum tercetak di label kemasan.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item" data-reveal style="--i:3">
+            <h3><button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-4" id="faq-q4">Alur pesan lewat WhatsApp gimana?<svg aria-hidden="true"><use href="#i-panah"/></svg></button></h3>
+            <div class="faq__a" id="faq-4" role="region" aria-labelledby="faq-q4"><div class="faq__a-in">
+              <ol>
+                <li>Rakit pesanan di halaman ini, lalu isi nama dan alamat di struk.</li>
+                <li>Tekan <b>Pesan via WhatsApp</b>. Isi pesannya sudah tertulis otomatis, tinggal kirim.</li>
+                <li>Admin membalas untuk konfirmasi stok, ongkir (kalau dikirim ke luar kota), total, dan jadwal antar atau ambil.</li>
+                <li>Bayar sesuai metode yang kamu pilih.</li>
+              </ol>
+            </div></div>
+          </div>
+
+          <div class="faq__item" data-reveal style="--i:4">
+            <h3><button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-5" id="faq-q5">Bayarnya kapan?<svg aria-hidden="true"><use href="#i-panah"/></svg></button></h3>
+            <div class="faq__a" id="faq-5" role="region" aria-labelledby="faq-q5"><div class="faq__a-in">
+              <p>QRIS dan e-wallet dibayar setelah admin mengonfirmasi pesanan. Kode QRIS atau nomor tujuannya dikirim di chat.</p>
+              <p>Kalau pilih COD (khusus area Bandung), bayar tunai saat barang kamu terima.</p>
+            </div></div>
+          </div>
+
+          <div class="faq__item" data-reveal style="--i:5">
+            <h3><button type="button" class="faq__q" aria-expanded="false" aria-controls="faq-6" id="faq-q6">Bisa kirim ke luar kota atau buat oleh-oleh?<svg aria-hidden="true"><use href="#i-panah"/></svg></button></h3>
+            <div class="faq__a" id="faq-6" role="region" aria-labelledby="faq-q6"><div class="faq__a-in">
+              <p>Bisa. Untuk area Bandung, pesanan diantar langsung atau COD. Untuk luar Bandung, pesanan dikirim lewat ekspedisi, dan ongkirnya dihitung admin sesuai alamat sebelum kamu bayar.</p>
+              <p>Mau dijadikan oleh-oleh? Toplesnya bertutup rapat dan tahan dibawa perjalanan. Tulis kebutuhanmu di kolom catatan struk, nanti admin bantu atur.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       F. FOOTER
+       ===================================================================== -->
+  <footer class="site-footer" id="kontak">
+    <div class="wrap">
+      <div class="site-footer__cta" data-reveal>
+        <h2 class="site-footer__title">Stok di rumah, bekal di kantor, oleh-oleh buat keluarga.</h2>
+        <a class="btn btn--emas btn--besar" href="#pesan">Pesan Taburasa Sekarang</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <div>
+          <h3>Jam antar area Bandung</h3>
+          <dl class="jam" data-jam>
+            <div><dt>Senin – Sabtu</dt><dd>10.00 – 20.00</dd></div>
+            <div><dt>Minggu &amp; tanggal merah</dt><dd>Libur antar</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>WhatsApp Business</h3>
+          <p><a class="site-footer__wa" data-wa-chat href="https://wa.me/6281312732274" target="_blank" rel="noopener">Chat admin Taburasa</a></p>
+          <p class="site-footer__nomor" data-wa-nomor>+62 813-1273-2274</p>
+        </div>
+        <div>
+          <h3>Taburasa</h3>
+          <p>Teri Tabur Medan untuk di rumah, di kantor, di kos, dan oleh-oleh. Renyah, gurih, dan nggak butuh kompor.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wordmark" aria-hidden="true"><div class="wordmark__rel"><span class="wordmark__grup"><span class="wordmark__kata wordmark__kata--emas">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--merah">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--krem">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--emas">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--merah">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--krem">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg></span><span class="wordmark__grup"><span class="wordmark__kata wordmark__kata--emas">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--merah">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--krem">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--emas">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--merah">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg><span class="wordmark__kata wordmark__kata--krem">Taburasa</span><svg class="wordmark__teri" viewBox="0 0 122 44"><use href="#i-teri-rapi"/></svg></span></div></div>
+
+    <div class="wrap">
+      <p class="site-footer__legal">© <span data-tahun>2026</span> Taburasa. Harga di halaman ini adalah estimasi; total final dikonfirmasi admin lewat WhatsApp.</p>
+    </div>
+  </footer>
+
+  <!-- Bilah pesanan melayang (HP) + latar laci struk -->
+  <div class="orderbar" data-orderbar>
+    <p class="orderbar__info"><span data-bar-count>0 item</span><b data-bar-total data-val="0">Rp0</b></p>
+    <button class="orderbar__btn" type="button" data-struk-buka aria-controls="struk" aria-expanded="false">Lihat struk</button>
+  </div>
+  <div class="backdrop" data-backdrop></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/order-builder.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
