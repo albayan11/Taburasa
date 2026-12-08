@@ -813,7 +813,7 @@ button, input, textarea { font: inherit; color: inherit; }
 }
 
 /* -------------------------------------------------------------- 7. Bento */
-.alasan { padding-block: var(--section); border-top: var(--garis) solid var(--arang); }
+.alasan { padding-block: calc(var(--section) * 0.5) var(--section); border-top: var(--garis) solid var(--arang); }
 
 .bento {
   list-style: none;
@@ -926,8 +926,8 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* ------------------------------------------------- 7b. Produk asli */
 .asli {
-  /* latar sama dengan "Kenapa Taburasa", jadi jarak atas cukup setengah */
-  padding-block: max(1rem, calc(var(--section) * 0.45 - 1cm)) var(--section);
+  padding-block: calc(var(--section) * 0.5) calc(var(--section) * 0.6);
+  background: var(--kraft); /* latar krem tua, beda dari bagian atas & bawah */
 }
 .asli__grid { display: grid; gap: var(--s-7); margin-top: var(--s-6); }
 @media (min-width: 900px) {
@@ -1419,7 +1419,7 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* ------------------------------------------------------------- 10. Ulasan */
 .bukti {
-  padding-block: var(--section) calc(var(--section) * 0.6);
+  padding-block: calc(var(--section) * 0.5) calc(var(--section) * 0.6);
   background: var(--kraft);
   border-top: var(--garis) solid var(--arang);
   overflow: clip;
@@ -1657,7 +1657,7 @@ button, input, textarea { font: inherit; color: inherit; }
 /* ------------------------------------------------------------- 12. Footer */
 .site-footer {
   position: relative;
-  padding-top: var(--section);
+  padding-top: calc(var(--section) * 0.5);
   /* ruang untuk bilah pesanan melayang di HP */
   padding-bottom: 6.5rem;
   background: var(--arang);
@@ -1667,7 +1667,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .site-footer :focus-visible { outline-color: var(--teri-terang); }
 
 .site-footer__title { max-width: 15ch; font-size: var(--t-3xl); font-weight: 900; line-height: 0.98; letter-spacing: -0.02em; }
-.site-footer__cta .btn { margin-top: var(--s-6); }
+.site-footer__cta .btn { margin-top: var(--s-5); }
 
 .site-footer__grid {
   display: grid;
