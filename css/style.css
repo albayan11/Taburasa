@@ -1008,7 +1008,7 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* ------------------------------------------------- 8. Katalog & opsi */
 .pesan {
-  padding-block: max(1rem, calc(var(--section) * 0.45 - 1cm)) var(--section);
+  padding-block: calc(var(--section) * 0.5) var(--section);
   background: var(--nasi);
 }
 .pesan__grid { display: grid; gap: var(--s-7); }
@@ -1561,7 +1561,7 @@ button, input, textarea { font: inherit; color: inherit; }
 }
 
 /* ---------------------------------------------------- 11. FAQ & jaminan */
-.faq { padding-block: calc(var(--section) * 0.6) var(--section); background: var(--kraft); }
+.faq { padding-block: 0 var(--section); background: var(--kraft); }
 .faq__grid { display: grid; gap: var(--s-7); }
 
 .jaminan {
